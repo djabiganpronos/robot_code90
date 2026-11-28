@@ -1,184 +1,15 @@
 {
-  "generated_at": "2026-11-28T14:54:47.567507+00:00",
+  "generated_at": "2026-11-28T23:14:25.131180+00:00",
   "erreur": null,
-  "nb_matchs": 28,
+  "nb_matchs": 11,
   "matchs": [
     {
-      "match": "1. FC Saarbrücken vs Alemannia Aachen",
-      "competition": "3. Liga - Germany",
-      "commence_time": "2026-11-28T13:00:00Z",
+      "match": "Philadelphia Union vs New England Revolution",
+      "competition": "MLS",
+      "commence_time": "2026-11-28T21:40:00Z",
       "modele_a": {
-        "pari": "MOINS DE 1.5 BUTS",
-        "cote": 1.12,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "FC Würzburger Kickers vs Fortuna Düsseldorf",
-      "competition": "3. Liga - Germany",
-      "commence_time": "2026-11-28T13:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.1,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Samsunspor vs Genclerbirligi SK",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-11-28T13:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.04,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Real Betis vs Rayo Vallecano",
-      "competition": "La Liga - Spain",
-      "commence_time": "2026-11-28T13:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 1.5 BUTS",
-        "cote": 1.39,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Rot-Weiss Essen vs TSG Hoffenheim II",
-      "competition": "3. Liga - Germany",
-      "commence_time": "2026-11-28T13:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.22,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "SC Preußen Münster vs SC Verl",
-      "competition": "3. Liga - Germany",
-      "commence_time": "2026-11-28T13:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 0.5 BUTS",
-        "cote": 1.04,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Waldhof Mannheim vs VfB Stuttgart II",
-      "competition": "3. Liga - Germany",
-      "commence_time": "2026-11-28T13:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.02,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Las Palmas vs Andorra CF",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-11-28T13:01:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 5.5 BUTS",
-        "cote": 1.03,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Tremblay FC vs Red Star",
-      "competition": "Coupe de France",
-      "commence_time": "2026-11-28T13:02:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 1.5 BUTS",
-        "cote": 1.36,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Widzew Łódź vs Zagłębie Lubin",
-      "competition": "Ekstraklasa - Poland",
-      "commence_time": "2026-11-28T13:45:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.48,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Ascoli vs Virtus Entella",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-11-28T14:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.57,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Carrarese vs Juve Stabia",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-11-28T14:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 1.5 BUTS",
-        "cote": 1.71,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Empoli vs Hellas Verona",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-11-28T14:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.7,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Norrby IF vs Lunds BK",
-      "competition": "Superettan - Sweden",
-      "commence_time": "2026-11-28T14:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.25 BUTS",
-        "cote": 1.83,
+        "pari": "PLUS DE 0.5 BUTS",
+        "cote": 1.56,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -186,24 +17,11 @@
       "score": null
     },
     {
-      "match": "Frosinone vs Parma",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-11-28T14:02:00Z",
+      "match": "Fortaleza vs Criciuma",
+      "competition": "Brazil Série B",
+      "commence_time": "2026-11-28T23:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.0 BUTS",
-        "cote": 1.84,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Al-Ettifaq vs Al-Hilal",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-11-28T14:21:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.75 BUTS",
+        "pari": "MOINS DE 1.75 BUTS",
         "cote": 1.83,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
@@ -212,58 +30,32 @@
       "score": null
     },
     {
-      "match": "1. FC Köln vs Elversberg",
-      "competition": "Bundesliga - Germany",
-      "commence_time": "2026-11-28T14:30:00Z",
+      "match": "Velez Sarsfield BA vs Independiente",
+      "competition": "Primera División - Argentina",
+      "commence_time": "2026-11-28T23:00:00Z",
       "modele_a": null,
       "score": null
     },
     {
-      "match": "Hamburger SV vs Bayern Munich",
-      "competition": "Bundesliga - Germany",
-      "commence_time": "2026-11-28T14:30:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE BAYERN MUNICH",
-        "cote": 1.45,
-        "indice_fixe": 84,
-        "motif": "Cote extérieur en fourchette favorite",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "SC Paderborn vs FC Schalke 04",
-      "competition": "Bundesliga - Germany",
-      "commence_time": "2026-11-28T14:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 88,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Over"
-      },
-      "score": null
-    },
-    {
-      "match": "FSV Mainz 05 vs Union Berlin",
-      "competition": "Bundesliga - Germany",
-      "commence_time": "2026-11-28T14:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Aberdeen vs Dundee FC",
-      "competition": "Premiership - Scotland",
-      "commence_time": "2026-11-28T15:00:00Z",
+      "match": "Colo Colo vs La Serena",
+      "competition": "Primera División - Chile",
+      "commence_time": "2026-11-28T23:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.75,
+        "cote": 1.57,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "FC Cincinnati vs Nashville SC",
+      "competition": "MLS",
+      "commence_time": "2026-11-28T23:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.56,
         "indice_fixe": 85,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Over"
@@ -271,71 +63,12 @@
       "score": null
     },
     {
-      "match": "Fleetwood Town vs Accrington Stanley",
-      "competition": "League 2",
-      "commence_time": "2026-11-28T15:00:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Volos FC vs Asteras Tripolis",
-      "competition": "Super League - Greece",
-      "commence_time": "2026-11-28T15:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.55,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Rochdale vs Barnet",
-      "competition": "League 2",
-      "commence_time": "2026-11-28T15:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.55,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Wimbledon vs Barnsley",
-      "competition": "League 1",
-      "commence_time": "2026-11-28T15:00:00Z",
+      "match": "Botafogo vs Bahia",
+      "competition": "Brazil Série A",
+      "commence_time": "2026-11-29T00:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.54,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Birmingham City vs Bolton Wanderers",
-      "competition": "Championship",
-      "commence_time": "2026-11-28T15:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.54,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Stevenage vs Blackpool",
-      "competition": "League 1",
-      "commence_time": "2026-11-28T15:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.75,
+        "cote": 1.5,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "1X2"
@@ -343,15 +76,55 @@
       "score": null
     },
     {
-      "match": "Bodø/Glimt vs KFUM",
-      "competition": "Eliteserien - Norway",
-      "commence_time": "2026-11-28T15:00:00Z",
+      "match": "Atlas vs Toluca",
+      "competition": "Liga MX",
+      "commence_time": "2026-11-29T01:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.72,
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.53,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Instituto de Córdoba vs River Plate",
+      "competition": "Primera División - Argentina",
+      "commence_time": "2026-11-29T01:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Los Angeles FC vs St. Louis City SC",
+      "competition": "MLS",
+      "commence_time": "2026-11-29T01:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.56,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "América vs Monterrey",
+      "competition": "Liga MX",
+      "commence_time": "2026-11-29T03:10:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Portland Timbers vs FC Dallas",
+      "competition": "MLS",
+      "commence_time": "2026-11-29T03:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.56,
+        "indice_fixe": 88,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Over"
       },
       "score": null
     }
