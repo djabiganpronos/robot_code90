@@ -1,126 +1,8 @@
 {
-  "generated_at": "2026-11-29T23:37:04.196062+00:00",
+  "generated_at": "2026-11-30T05:43:52.017951+00:00",
   "erreur": null,
-  "nb_matchs": 16,
+  "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Internacional vs Bragantino-SP",
-      "competition": "Brazil Série A",
-      "commence_time": "2026-11-29T21:31:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 1.5 BUTS",
-        "cote": 1.05,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Corinthians vs Grêmio",
-      "competition": "Brazil Série A",
-      "commence_time": "2026-11-29T21:32:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.02,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Atletico Mineiro vs Vasco da Gama",
-      "competition": "Brazil Série A",
-      "commence_time": "2026-11-29T22:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.62,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Boca Juniors vs Gimnasia La Plata",
-      "competition": "Primera División - Argentina",
-      "commence_time": "2026-11-29T23:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Audax Italiano vs Palestino",
-      "competition": "Primera División - Chile",
-      "commence_time": "2026-11-29T23:31:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Ñublense vs Cobresal",
-      "competition": "Primera División - Chile",
-      "commence_time": "2026-11-29T23:31:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Everton de Viña del Mar vs O'Higgins",
-      "competition": "Primera División - Chile",
-      "commence_time": "2026-11-29T23:31:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.75 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Union La Calera vs Universidad de Concepción",
-      "competition": "Primera División - Chile",
-      "commence_time": "2026-11-29T23:31:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Guadalajara vs Pachuca",
-      "competition": "Liga MX",
-      "commence_time": "2026-11-30T01:07:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.65,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Cruz Azul vs León",
-      "competition": "Liga MX",
-      "commence_time": "2026-11-30T03:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.57,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Goztepe vs Trabzonspor",
       "competition": "Turkey Super League",
@@ -151,13 +33,7 @@
       "match": "Lecce vs Atalanta BC",
       "competition": "Serie A - Italy",
       "commence_time": "2026-11-30T17:30:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE ATALANTA BC",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Cote extérieur en fourchette favorite",
-        "tendance_publique": "1X2"
-      },
+      "modele_a": null,
       "score": null
     },
     {
@@ -191,6 +67,32 @@
       "competition": "Denmark Superliga",
       "commence_time": "2026-11-30T18:00:00Z",
       "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Lillestrom vs HamKam",
+      "competition": "Eliteserien - Norway",
+      "commence_time": "2026-11-30T18:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.64,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "US Catanzaro 1929 vs Avellino",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-11-30T19:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.78,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
       "score": null
     }
   ],
