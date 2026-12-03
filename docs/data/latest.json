@@ -1,80 +1,15 @@
 {
-  "generated_at": "2026-12-02T14:47:11.767964+00:00",
+  "generated_at": "2026-12-03T19:13:26.663095+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 12,
   "matchs": [
     {
-      "match": "1. FC Kaiserslautern vs SC Freiburg",
-      "competition": "DFB-Pokal",
-      "commence_time": "2026-12-02T17:00:00Z",
+      "match": "Al-Hilal vs Diriyah Club",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-03T17:31:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.72,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Bayer Leverkusen vs RB Leipzig",
-      "competition": "DFB-Pokal",
-      "commence_time": "2026-12-02T17:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.65,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "AD Ceuta FC vs Cádiz CF",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-02T17:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.84,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Club Portugalete vs Deportivo La Coruña",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-02T18:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE DEPORTIVO LA CORUÑA",
-        "cote": 1.44,
-        "indice_fixe": 84,
-        "motif": "Cote extérieur en fourchette favorite",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Real Sociedad vs Real Madrid",
-      "competition": "La Liga - Spain",
-      "commence_time": "2026-12-02T18:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.75,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "UE Sant Andreu vs SD Eibar",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-02T18:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.75 BUTS",
-        "cote": 1.82,
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.51,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -82,18 +17,129 @@
       "score": null
     },
     {
-      "match": "Almería vs Granada CF",
+      "match": "Atlético Paso vs Sevilla",
       "competition": "Copa del Rey",
-      "commence_time": "2026-12-02T19:00:00Z",
+      "commence_time": "2026-12-03T18:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 5.75 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Real Ávila vs Getafe",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-03T18:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE GETAFE",
+        "cote": 1.74,
+        "indice_fixe": 78,
+        "motif": "Cote extérieur en fourchette favorite",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Varbergs BoIS vs Örgryte IS",
+      "competition": "Allsvenskan - Sweden",
+      "commence_time": "2026-12-03T18:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE VARBERGS BOIS",
+        "cote": 1.35,
+        "indice_fixe": 84,
+        "motif": "Cote domicile en fourchette favorite",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Zaragoza vs Burgos CF",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-03T20:00:00Z",
       "modele_a": null,
       "score": null
     },
     {
-      "match": "Cultural Leonesa vs CD Castellón",
+      "match": "SD Amorebieta vs CA Osasuna",
       "competition": "Copa del Rey",
-      "commence_time": "2026-12-02T19:00:00Z",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE CA OSASUNA",
+        "cote": 1.52,
+        "indice_fixe": 78,
+        "motif": "Cote extérieur en fourchette favorite",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "CD Coria vs Málaga",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Tottenham Hotspur vs Fulham",
+      "competition": "EPL",
+      "commence_time": "2026-12-03T20:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.73,
+        "indice_fixe": 88,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Over"
+      },
+      "score": null
+    },
+    {
+      "match": "Juventus vs Sassuolo",
+      "competition": "Coppa Italia",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.7,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Real Jaen vs Valencia",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.0 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Monterrey vs Guadalajara",
+      "competition": "Liga MX",
+      "commence_time": "2026-12-04T03:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.65,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "FC Tokyo vs Kawasaki Frontale",
+      "competition": "J League",
+      "commence_time": "2026-12-04T09:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.25 BUTS",
         "cote": 1.85,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
