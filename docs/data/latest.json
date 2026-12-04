@@ -1,28 +1,15 @@
 {
-  "generated_at": "2026-12-03T19:13:26.663095+00:00",
+  "generated_at": "2026-12-04T12:31:27.172132+00:00",
   "erreur": null,
-  "nb_matchs": 12,
+  "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Al-Hilal vs Diriyah Club",
+      "match": "Neom vs Al-Kholood",
       "competition": "Saudi Pro League",
-      "commence_time": "2026-12-03T17:31:00Z",
+      "commence_time": "2026-12-04T12:40:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.51,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Atlético Paso vs Sevilla",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 5.75 BUTS",
-        "cote": 1.81,
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.71,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -30,104 +17,12 @@
       "score": null
     },
     {
-      "match": "Real Ávila vs Getafe",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE GETAFE",
-        "cote": 1.74,
-        "indice_fixe": 78,
-        "motif": "Cote extérieur en fourchette favorite",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Varbergs BoIS vs Örgryte IS",
-      "competition": "Allsvenskan - Sweden",
-      "commence_time": "2026-12-03T18:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE VARBERGS BOIS",
-        "cote": 1.35,
-        "indice_fixe": 84,
-        "motif": "Cote domicile en fourchette favorite",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Zaragoza vs Burgos CF",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-03T20:00:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "SD Amorebieta vs CA Osasuna",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-03T20:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE CA OSASUNA",
-        "cote": 1.52,
-        "indice_fixe": 78,
-        "motif": "Cote extérieur en fourchette favorite",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "CD Coria vs Málaga",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-03T20:00:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Tottenham Hotspur vs Fulham",
-      "competition": "EPL",
-      "commence_time": "2026-12-03T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.73,
-        "indice_fixe": 88,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Over"
-      },
-      "score": null
-    },
-    {
-      "match": "Juventus vs Sassuolo",
-      "competition": "Coppa Italia",
-      "commence_time": "2026-12-03T20:00:00Z",
+      "match": "Al-Khaleej vs Al-Ittihad",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-04T12:55:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.7,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Real Jaen vs Valencia",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-03T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Monterrey vs Guadalajara",
-      "competition": "Liga MX",
-      "commence_time": "2026-12-04T03:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.65,
+        "cote": 1.57,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -135,14 +30,73 @@
       "score": null
     },
     {
-      "match": "FC Tokyo vs Kawasaki Frontale",
-      "competition": "J League",
-      "commence_time": "2026-12-04T09:30:00Z",
+      "match": "Al-Ahli vs Al-Faisaly KSA FC",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-04T15:15:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.25 BUTS",
-        "cote": 1.85,
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.68,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "FC Dynamo Makhachkala vs Kryliya Sovetov",
+      "competition": "Premier League - Russia",
+      "commence_time": "2026-12-04T16:30:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Galatasaray vs Çaykur Rizespor",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-04T17:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.38,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Wieczysta Kraków vs Korona Kielce",
+      "competition": "Ekstraklasa - Poland",
+      "commence_time": "2026-12-04T17:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.57,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Al-Nassr vs Al-Qadsiah",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-04T17:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.74,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Arminia Bielefeld vs Dynamo Dresden",
+      "competition": "Bundesliga 2 - Germany",
+      "commence_time": "2026-12-04T17:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.68,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
