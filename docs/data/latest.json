@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-04T12:31:27.172132+00:00",
+  "generated_at": "2026-12-05T00:30:24.084338+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Neom vs Al-Kholood",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-04T12:40:00Z",
+      "match": "JEF United Chiba vs Kashima Antlers",
+      "competition": "J League",
+      "commence_time": "2026-12-05T04:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.71,
+        "cote": 1.8,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -17,12 +17,12 @@
       "score": null
     },
     {
-      "match": "Al-Khaleej vs Al-Ittihad",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-04T12:55:00Z",
+      "match": "Jeju United FC vs Bucheon FC 1995",
+      "competition": "K League 1",
+      "commence_time": "2026-12-05T05:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.57,
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.81,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -30,58 +30,39 @@
       "score": null
     },
     {
-      "match": "Al-Ahli vs Al-Faisaly KSA FC",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-04T15:15:00Z",
+      "match": "FC Anyang vs Gwangju FC",
+      "competition": "K League 1",
+      "commence_time": "2026-12-05T05:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.68,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.77,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
       },
       "score": null
     },
     {
-      "match": "FC Dynamo Makhachkala vs Kryliya Sovetov",
-      "competition": "Premier League - Russia",
-      "commence_time": "2026-12-04T16:30:00Z",
+      "match": "Tokyo Verdy vs Kyoto Purple Sanga",
+      "competition": "J League",
+      "commence_time": "2026-12-05T05:00:00Z",
       "modele_a": null,
       "score": null
     },
     {
-      "match": "Galatasaray vs Çaykur Rizespor",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-04T17:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.38,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
+      "match": "Urawa Red Diamonds vs Nagoya Grampus",
+      "competition": "J League",
+      "commence_time": "2026-12-05T05:00:00Z",
+      "modele_a": null,
       "score": null
     },
     {
-      "match": "Wieczysta Kraków vs Korona Kielce",
-      "competition": "Ekstraklasa - Poland",
-      "commence_time": "2026-12-04T17:00:00Z",
+      "match": "Sangju Sangmu FC vs Pohang Steelers",
+      "competition": "K League 1",
+      "commence_time": "2026-12-05T05:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.57,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Al-Nassr vs Al-Qadsiah",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-04T17:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.74,
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.72,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -89,16 +70,17 @@
       "score": null
     },
     {
-      "match": "Arminia Bielefeld vs Dynamo Dresden",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-04T17:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.68,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
+      "match": "Cerezo Osaka vs Mito HollyHock",
+      "competition": "J League",
+      "commence_time": "2026-12-05T06:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "V-Varen Nagasaki vs Shimizu S Pulse",
+      "competition": "J League",
+      "commence_time": "2026-12-05T06:00:00Z",
+      "modele_a": null,
       "score": null
     }
   ],
