@@ -1,50 +1,17 @@
 {
-  "generated_at": "2026-12-05T23:43:56.751615+00:00",
+  "generated_at": "2026-12-06T05:23:00.031997+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 12,
   "matchs": [
-    {
-      "match": "New England Revolution vs Columbus Crew SC",
-      "competition": "MLS",
-      "commence_time": "2026-12-06T00:30:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Wellington Phoenix FC vs Adelaide United",
-      "competition": "A-League",
-      "commence_time": "2026-12-06T02:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.0 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Cruz Azul vs Toluca",
-      "competition": "Liga MX",
-      "commence_time": "2026-12-06T03:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE CRUZ AZUL",
-        "cote": 1.52,
-        "indice_fixe": 78,
-        "motif": "Cote domicile en fourchette favorite",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Daejeon Citizen vs Ulsan Hyundai FC",
       "competition": "K League 1",
       "commence_time": "2026-12-06T05:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.56,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.68,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -55,7 +22,7 @@
       "commence_time": "2026-12-06T05:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.85,
+        "cote": 1.42,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "1X2"
@@ -67,10 +34,10 @@
       "competition": "J League",
       "commence_time": "2026-12-06T05:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 2.75 BUTS",
+        "cote": 1.84,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -80,8 +47,8 @@
       "competition": "K League 1",
       "commence_time": "2026-12-06T05:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.76,
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.48,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -92,13 +59,86 @@
       "match": "Gamba Osaka vs Yokohama F Marinos",
       "competition": "J League",
       "commence_time": "2026-12-06T06:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Sydney FC vs Melbourne Victory",
+      "competition": "A-League",
+      "commence_time": "2026-12-06T06:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Kashiwa Reysol vs Avispa Fukuoka",
+      "competition": "J League",
+      "commence_time": "2026-12-06T07:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.75 BUTS",
-        "cote": 1.84,
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
+      "score": null
+    },
+    {
+      "match": "FC Machida Zelvia vs Fagiano Okayama",
+      "competition": "J League",
+      "commence_time": "2026-12-06T07:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE FC MACHIDA ZELVIA",
+        "cote": 1.69,
+        "indice_fixe": 78,
+        "motif": "Cote domicile en fourchette favorite",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Erzurum BB vs Kocaelispor",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-06T10:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.49,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Heerenveen vs SC Cambuur",
+      "competition": "Dutch Eredivisie",
+      "commence_time": "2026-12-06T11:15:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.77,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Radomiak Radom vs Raków Częstochowa",
+      "competition": "Ekstraklasa - Poland",
+      "commence_time": "2026-12-06T11:15:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.53,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "FC Fakel Voronezh vs FK Rostov",
+      "competition": "Premier League - Russia",
+      "commence_time": "2026-12-06T11:30:00Z",
+      "modele_a": null,
       "score": null
     }
   ],
