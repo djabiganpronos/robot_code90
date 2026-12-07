@@ -1,60 +1,8 @@
 {
-  "generated_at": "2026-12-06T23:49:56.257622+00:00",
+  "generated_at": "2026-12-07T05:46:13.970459+00:00",
   "erreur": null,
-  "nb_matchs": 10,
+  "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "River Plate vs Independiente",
-      "competition": "Primera División - Argentina",
-      "commence_time": "2026-12-06T22:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 6.5 BUTS",
-        "cote": 1.61,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Vancouver Whitecaps FC vs San Jose Earthquakes",
-      "competition": "MLS",
-      "commence_time": "2026-12-06T23:40:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.8,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Rosario Central vs Boca Juniors",
-      "competition": "Primera División - Argentina",
-      "commence_time": "2026-12-07T01:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.0 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Guadalajara vs Monterrey",
-      "competition": "Liga MX",
-      "commence_time": "2026-12-07T02:07:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE GUADALAJARA",
-        "cote": 1.75,
-        "indice_fixe": 78,
-        "motif": "Cote domicile en fourchette favorite",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Abha Club vs Al-Kholood",
       "competition": "Saudi Pro League",
@@ -85,7 +33,13 @@
       "match": "Panetolikos Agrinio vs Atromitos Athens",
       "competition": "Super League - Greece",
       "commence_time": "2026-12-07T17:00:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "MOINS DE 2.25 BUTS",
+        "cote": 1.8,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
       "score": null
     },
     {
@@ -107,7 +61,7 @@
       "commence_time": "2026-12-07T17:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.44,
+        "cote": 1.45,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -120,9 +74,35 @@
       "commence_time": "2026-12-07T17:30:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.75 BUTS",
-        "cote": 1.82,
+        "cote": 1.79,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Viborg FF vs SonderjyskE",
+      "competition": "Denmark Superliga",
+      "commence_time": "2026-12-07T18:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE VIBORG FF",
+        "cote": 1.46,
+        "indice_fixe": 84,
+        "motif": "Cote domicile en fourchette favorite",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Wisła Płock vs Śląsk Wrocław",
+      "competition": "Ekstraklasa - Poland",
+      "commence_time": "2026-12-07T18:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.6,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
