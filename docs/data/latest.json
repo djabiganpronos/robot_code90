@@ -1,93 +1,61 @@
 {
-  "generated_at": "2026-12-08T09:26:40.605467+00:00",
+  "generated_at": "2026-12-08T22:56:37.068643+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Benevento vs Padova",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-08T11:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.67,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
+      "match": "Seoul E-Land FC vs Gwangju FC",
+      "competition": "K League 1",
+      "commence_time": "2026-12-09T10:00:00Z",
+      "modele_a": null,
       "score": null
     },
     {
-      "match": "Carrarese vs Pisa",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-08T14:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Vicenza vs Mantova",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-08T14:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Ascoli vs Juve Stabia",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-08T16:15:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Viking FK vs Feyenoord",
+      "match": "Real Betis vs Como",
       "competition": "UEFA Champions League",
-      "commence_time": "2026-12-08T17:45:00Z",
+      "commence_time": "2026-12-09T17:45:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.58,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "1X2"
       },
       "score": null
     },
     {
-      "match": "Villarreal vs Sabah FK",
+      "match": "ŠK Slovan Bratislava vs Shakhtar Donetsk",
       "competition": "UEFA Champions League",
-      "commence_time": "2026-12-08T17:45:00Z",
+      "commence_time": "2026-12-09T17:45:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.6,
-        "indice_fixe": 85,
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.61,
+        "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Over"
+        "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "Sampdoria vs Modena",
+      "match": "Hellas Verona vs Avellino",
       "competition": "Serie B - Italy",
-      "commence_time": "2026-12-08T18:30:00Z",
+      "commence_time": "2026-12-09T18:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Arezzo vs Cesena FC",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-09T19:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.75,
+        "cote": 1.65,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -95,14 +63,40 @@
       "score": null
     },
     {
-      "match": "Accrington Stanley vs Tranmere Rovers",
-      "competition": "EFL Trophy",
-      "commence_time": "2026-12-08T19:00:00Z",
+      "match": "Palermo vs Cremonese",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-09T19:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
         "cote": 1.7,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Empoli vs Südtirol",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-09T19:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.57,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Plymouth Argyle vs Peterborough United",
+      "competition": "EFL Trophy",
+      "commence_time": "2026-12-09T19:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.58,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
