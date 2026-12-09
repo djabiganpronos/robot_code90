@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:56:37.068643+00:00",
+  "generated_at": "2026-12-09T09:04:32.043562+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -16,7 +16,7 @@
       "commence_time": "2026-12-09T17:45:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.58,
+        "cote": 1.63,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "1X2"
@@ -29,7 +29,7 @@
       "commence_time": "2026-12-09T17:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.61,
+        "cote": 1.67,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -42,7 +42,7 @@
       "commence_time": "2026-12-09T18:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.75,
+        "cote": 1.8,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -55,7 +55,7 @@
       "commence_time": "2026-12-09T19:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.65,
+        "cote": 1.62,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
