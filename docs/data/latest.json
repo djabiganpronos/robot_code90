@@ -1,32 +1,25 @@
 {
-  "generated_at": "2026-12-09T09:04:32.043562+00:00",
+  "generated_at": "2026-12-10T02:09:38.392237+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Seoul E-Land FC vs Gwangju FC",
-      "competition": "K League 1",
-      "commence_time": "2026-12-09T10:00:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Real Betis vs Como",
-      "competition": "UEFA Champions League",
-      "commence_time": "2026-12-09T17:45:00Z",
+      "match": "Abha Club vs Al-Riyadh",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-10T12:30:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.63,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "ŠK Slovan Bratislava vs Shakhtar Donetsk",
-      "competition": "UEFA Champions League",
-      "commence_time": "2026-12-09T17:45:00Z",
+      "match": "Al-Faisaly KSA FC vs Al-Khaleej",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-10T14:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
         "cote": 1.67,
@@ -37,12 +30,25 @@
       "score": null
     },
     {
-      "match": "Hellas Verona vs Avellino",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-09T18:00:00Z",
+      "match": "FC Kairat vs Universitatea Craiova",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-10T15:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.77,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Diriyah Club vs Al-Fayha",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-10T17:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.8,
+        "cote": 1.64,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -50,25 +56,12 @@
       "score": null
     },
     {
-      "match": "Arezzo vs Cesena FC",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-09T19:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.62,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Palermo vs Cremonese",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-09T19:00:00Z",
+      "match": "AZ Alkmaar vs SK Sturm Graz",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T17:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.7,
+        "cote": 1.47,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -76,27 +69,34 @@
       "score": null
     },
     {
-      "match": "Empoli vs Südtirol",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-09T19:00:00Z",
+      "match": "Anderlecht vs TSG Hoffenheim",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T17:45:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Riga FC vs Atalanta BC",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-10T17:45:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.57,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
+        "pari": "VICTOIRE ATALANTA BC",
+        "cote": 1.52,
+        "indice_fixe": 78,
+        "motif": "Cote extérieur en fourchette favorite",
+        "tendance_publique": "1X2"
       },
       "score": null
     },
     {
-      "match": "Plymouth Argyle vs Peterborough United",
-      "competition": "EFL Trophy",
-      "commence_time": "2026-12-09T19:00:00Z",
+      "match": "Marseille vs Celta Vigo",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T17:45:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.58,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
