@@ -1,15 +1,224 @@
 {
-  "generated_at": "2026-12-10T02:09:38.392237+00:00",
+  "generated_at": "2026-12-10T21:49:12.081695+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 26,
   "matchs": [
     {
-      "match": "Abha Club vs Al-Riyadh",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-10T12:30:00Z",
+      "match": "AGF Aarhus vs FC Twente Enschede",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.71,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Brighton and Hove Albion vs AS Monaco",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Sint Truiden vs Ajax",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Benfica vs OFI Crete",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 7.5 BUTS",
+        "cote": 1.17,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Bournemouth vs Viktoria Plzeň",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 5.5 BUTS",
+        "cote": 1.25,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Hajduk Split vs FC Nordsjaelland",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.21,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "FC Thun vs Gent",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Hearts vs FK Borac Banja Luka",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 0.5 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 88,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Over"
+      },
+      "score": null
+    },
+    {
+      "match": "KF Egnatia vs FK Kauno Žalgiris",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.56,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Lech Poznań vs Ferencváros TC",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.05,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Leicester City vs Sheffield Wednesday",
+      "competition": "League 1",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.05,
+        "indice_fixe": 88,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Over"
+      },
+      "score": null
+    },
+    {
+      "match": "PFC Levski Sofia vs Lillestrom",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 6.5 BUTS",
+        "cote": 1.12,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Lyon vs Union Saint-Gilloise",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.18,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Mjällby AIF vs Pafos FC",
+      "competition": "UEFA Europa Conference League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.61,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Real Sociedad vs Torreense",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 5.5 BUTS",
+        "cote": 1.28,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Salzburg vs Sparta Prague",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.14,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "AC Milan vs Sunderland",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T20:02:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.18,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Bayer Leverkusen vs Besiktas JK",
+      "competition": "UEFA Europa League",
+      "commence_time": "2026-12-10T20:15:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.85,
+        "cote": 1.52,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -17,9 +226,87 @@
       "score": null
     },
     {
-      "match": "Al-Faisaly KSA FC vs Al-Khaleej",
+      "match": "Cruz Azul vs Guadalajara",
+      "competition": "Liga MX",
+      "commence_time": "2026-12-11T02:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.67,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Adelaide United vs Macarthur FC",
+      "competition": "A-League",
+      "commence_time": "2026-12-11T08:40:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.65,
+        "indice_fixe": 88,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Over"
+      },
+      "score": null
+    },
+    {
+      "match": "Perth Glory vs Melbourne City",
+      "competition": "A-League",
+      "commence_time": "2026-12-11T10:45:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.72,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Al-Qadsiah vs Al-Fateh",
       "competition": "Saudi Pro League",
-      "commence_time": "2026-12-10T14:45:00Z",
+      "commence_time": "2026-12-11T11:40:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.54,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Al-Kholood vs Al-Hilal",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-11T14:50:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Çorum FK vs Amed SK",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-11T17:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.6,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Wisła Płock vs Raków Częstochowa",
+      "competition": "Ekstraklasa - Poland",
+      "commence_time": "2026-12-11T17:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
         "cote": 1.67,
@@ -30,71 +317,12 @@
       "score": null
     },
     {
-      "match": "FC Kairat vs Universitatea Craiova",
-      "competition": "UEFA Europa Conference League",
-      "commence_time": "2026-12-10T15:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.77,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Diriyah Club vs Al-Fayha",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-10T17:30:00Z",
+      "match": "Arminia Bielefeld vs 1. FC Kaiserslautern",
+      "competition": "Bundesliga 2 - Germany",
+      "commence_time": "2026-12-11T17:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.64,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "AZ Alkmaar vs SK Sturm Graz",
-      "competition": "UEFA Europa League",
-      "commence_time": "2026-12-10T17:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.47,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Anderlecht vs TSG Hoffenheim",
-      "competition": "UEFA Europa League",
-      "commence_time": "2026-12-10T17:45:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Riga FC vs Atalanta BC",
-      "competition": "UEFA Europa Conference League",
-      "commence_time": "2026-12-10T17:45:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE ATALANTA BC",
-        "cote": 1.52,
-        "indice_fixe": 78,
-        "motif": "Cote extérieur en fourchette favorite",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Marseille vs Celta Vigo",
-      "competition": "UEFA Europa League",
-      "commence_time": "2026-12-10T17:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.75,
+        "cote": 1.66,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
