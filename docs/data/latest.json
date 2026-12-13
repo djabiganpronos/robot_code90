@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-12T09:03:56.924977+00:00",
+  "generated_at": "2026-12-13T03:44:28.669800+00:00",
   "erreur": null,
   "nb_matchs": 9,
   "matchs": [
     {
-      "match": "Melbourne Victory vs Newcastle Jets FC",
-      "competition": "A-League",
-      "commence_time": "2026-12-12T08:46:00Z",
+      "match": "Vancouver Whitecaps FC vs St. Louis City SC",
+      "competition": "MLS",
+      "commence_time": "2026-12-13T02:15:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.49,
+        "pari": "PLUS DE 2.75 BUTS",
+        "cote": 1.72,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -17,19 +17,58 @@
       "score": null
     },
     {
-      "match": "Erzurum BB vs Kasimpasa SK",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-12T10:30:00Z",
+      "match": "Yokohama F Marinos vs V-Varen Nagasaki",
+      "competition": "J League",
+      "commence_time": "2026-12-13T04:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.0 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Fagiano Okayama vs Kashiwa Reysol",
+      "competition": "J League",
+      "commence_time": "2026-12-13T05:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Hiroshima Sanfrecce FC vs Kashima Antlers",
+      "competition": "J League",
+      "commence_time": "2026-12-13T05:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.7,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Kyoto Purple Sanga vs JEF United Chiba",
+      "competition": "J League",
+      "commence_time": "2026-12-13T05:00:00Z",
       "modele_a": null,
       "score": null
     },
     {
-      "match": "Werder Bremen vs Eintracht Frankfurt",
-      "competition": "Frauen-Bundesliga",
-      "commence_time": "2026-12-12T11:00:00Z",
+      "match": "Avispa Fukuoka vs FC Tokyo",
+      "competition": "J League",
+      "commence_time": "2026-12-13T06:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.55,
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.85,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -37,12 +76,12 @@
       "score": null
     },
     {
-      "match": "Eintracht Braunschweig vs Karlsruher SC",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-12T12:00:00Z",
+      "match": "Urawa Red Diamonds vs Kawasaki Frontale",
+      "competition": "J League",
+      "commence_time": "2026-12-13T06:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.45,
+        "pari": "MOINS DE 3.25 BUTS",
+        "cote": 1.85,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -50,66 +89,27 @@
       "score": null
     },
     {
-      "match": "Holstein Kiel vs Hannover 96",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-12T12:00:00Z",
+      "match": "Nagoya Grampus vs Mito HollyHock",
+      "competition": "J League",
+      "commence_time": "2026-12-13T06:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE NAGOYA GRAMPUS",
+        "cote": 1.73,
+        "indice_fixe": 78,
+        "motif": "Cote domicile en fourchette favorite",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Western Sydney Wanderers vs Wellington Phoenix FC",
+      "competition": "A-League",
+      "commence_time": "2026-12-13T08:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.51,
+        "cote": 1.62,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Hertha Berlin vs SV Darmstadt 98",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-12T12:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Burton Albion vs Reading",
-      "competition": "League 1",
-      "commence_time": "2026-12-12T12:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.75 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Chesterfield FC vs Grimsby Town",
-      "competition": "League 2",
-      "commence_time": "2026-12-12T12:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.75 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Preston North End vs Middlesbrough",
-      "competition": "Championship",
-      "commence_time": "2026-12-12T12:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.51,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
