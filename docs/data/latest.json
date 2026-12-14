@@ -1,100 +1,8 @@
 {
-  "generated_at": "2026-12-13T20:45:35.657511+00:00",
+  "generated_at": "2026-12-14T11:59:15.942934+00:00",
   "erreur": null,
-  "nb_matchs": 15,
+  "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Crystal Palace vs Manchester United",
-      "competition": "EPL",
-      "commence_time": "2026-12-13T19:00:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Ajax vs SC Cambuur",
-      "competition": "Dutch Eredivisie",
-      "commence_time": "2026-12-13T19:01:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.48,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Napoli vs AC Milan",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-13T19:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 1.25 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Lyon vs Marseille",
-      "competition": "Ligue 1 - France",
-      "commence_time": "2026-12-13T19:45:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE MARSEILLE",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Cote extérieur en fourchette favorite",
-        "tendance_publique": "Over"
-      },
-      "score": null
-    },
-    {
-      "match": "Real Madrid vs CA Osasuna",
-      "competition": "La Liga - Spain",
-      "commence_time": "2026-12-13T20:02:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Real Valladolid CF vs Tenerife",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-13T20:02:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.62,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "FC Porto vs CF Estrela",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-13T20:31:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.5,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Guadalajara vs Cruz Azul",
-      "competition": "Liga MX",
-      "commence_time": "2026-12-14T02:07:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Bayer Leverkusen vs 1. FC Köln",
       "competition": "Frauen-Bundesliga",
@@ -113,10 +21,10 @@
       "competition": "Super League - Greece",
       "commence_time": "2026-12-14T17:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.25 BUTS",
-        "cote": 1.84,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -127,7 +35,7 @@
       "commence_time": "2026-12-14T17:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.46,
+        "cote": 1.48,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -138,20 +46,20 @@
       "match": "Atalanta BC vs Genoa",
       "competition": "Serie A - Italy",
       "commence_time": "2026-12-14T17:30:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "PLUS DE 2.75 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 85,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Over"
+      },
       "score": null
     },
     {
       "match": "Piast Gliwice vs Zagłębie Lubin",
       "competition": "Ekstraklasa - Poland",
       "commence_time": "2026-12-14T18:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
+      "modele_a": null,
       "score": null
     },
     {
@@ -160,7 +68,7 @@
       "commence_time": "2026-12-14T19:30:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.82,
+        "cote": 1.78,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -173,9 +81,22 @@
       "commence_time": "2026-12-14T19:45:00Z",
       "modele_a": {
         "pari": "VICTOIRE JUVENTUS",
-        "cote": 1.4,
+        "cote": 1.42,
         "indice_fixe": 84,
         "motif": "Cote domicile en fourchette favorite",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Sochaux vs Montpellier",
+      "competition": "Ligue 2 - France",
+      "commence_time": "2026-12-14T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
