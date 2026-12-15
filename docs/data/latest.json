@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-14T11:59:15.942934+00:00",
+  "generated_at": "2026-12-15T09:51:03.132608+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 9,
   "matchs": [
     {
-      "match": "Bayer Leverkusen vs 1. FC Köln",
-      "competition": "Frauen-Bundesliga",
-      "commence_time": "2026-12-14T17:00:00Z",
+      "match": "Adelaide United vs Brisbane Roar",
+      "competition": "A-League",
+      "commence_time": "2026-12-15T08:30:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.62,
+        "pari": "PLUS DE 2.0 BUTS",
+        "cote": 1.75,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -17,12 +17,12 @@
       "score": null
     },
     {
-      "match": "AE Kifisia FC vs OFI Crete",
-      "competition": "Super League - Greece",
-      "commence_time": "2026-12-14T17:00:00Z",
+      "match": "Al-Hazem vs Al-Qadsiah",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-15T14:50:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.81,
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.66,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -30,73 +30,80 @@
       "score": null
     },
     {
-      "match": "Gazişehir Gaziantep vs Besiktas JK",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-14T17:00:00Z",
+      "match": "Al-Ahli vs Al-Ettifaq",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-15T17:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.48,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.66,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "Atalanta BC vs Genoa",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-14T17:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.75 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 85,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Over"
-      },
-      "score": null
-    },
-    {
-      "match": "Piast Gliwice vs Zagłębie Lubin",
-      "competition": "Ekstraklasa - Poland",
-      "commence_time": "2026-12-14T18:00:00Z",
+      "match": "CE Europa vs Málaga",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-15T18:00:00Z",
       "modele_a": null,
       "score": null
     },
     {
-      "match": "CD Eldense vs Andorra CF",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-14T19:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.78,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
+      "match": "Zamora CF vs Real Betis",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-15T18:00:00Z",
+      "modele_a": null,
       "score": null
     },
     {
-      "match": "Juventus vs Monza",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-14T19:45:00Z",
+      "match": "Barnsley vs Milton Keynes Dons",
+      "competition": "League 1",
+      "commence_time": "2026-12-15T19:45:00Z",
       "modele_a": {
-        "pari": "VICTOIRE JUVENTUS",
-        "cote": 1.42,
-        "indice_fixe": 84,
-        "motif": "Cote domicile en fourchette favorite",
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.56,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "1X2"
       },
       "score": null
     },
     {
-      "match": "Sochaux vs Montpellier",
-      "competition": "Ligue 2 - France",
-      "commence_time": "2026-12-14T19:45:00Z",
+      "match": "Colchester United vs Port Vale",
+      "competition": "League 2",
+      "commence_time": "2026-12-15T19:45:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.75,
+        "cote": 1.72,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Doncaster Rovers vs Oxford United",
+      "competition": "League 1",
+      "commence_time": "2026-12-15T19:45:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.68,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Peterborough United vs Notts County",
+      "competition": "League 1",
+      "commence_time": "2026-12-15T19:45:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.77,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
