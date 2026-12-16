@@ -1,15 +1,28 @@
 {
-  "generated_at": "2026-12-15T09:51:03.132608+00:00",
+  "generated_at": "2026-12-16T05:29:19.086139+00:00",
   "erreur": null,
-  "nb_matchs": 9,
+  "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Adelaide United vs Brisbane Roar",
-      "competition": "A-League",
-      "commence_time": "2026-12-15T08:30:00Z",
+      "match": "Kashima Antlers vs FC Machida Zelvia",
+      "competition": "J League",
+      "commence_time": "2026-12-16T10:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.0 BUTS",
-        "cote": 1.75,
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.76,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Gamba Osaka vs Kashiwa Reysol",
+      "competition": "J League",
+      "commence_time": "2026-12-16T10:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.56,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -17,12 +30,38 @@
       "score": null
     },
     {
-      "match": "Al-Hazem vs Al-Qadsiah",
+      "match": "Al-Fateh vs Al-Kholood",
       "competition": "Saudi Pro League",
-      "commence_time": "2026-12-15T14:50:00Z",
+      "commence_time": "2026-12-16T14:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.55,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Al-Shabab vs Neom",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-16T14:45:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.51,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Al-Fayha vs Al-Nassr",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-16T16:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.66,
+        "cote": 1.8,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -30,39 +69,25 @@
       "score": null
     },
     {
-      "match": "Al-Ahli vs Al-Ettifaq",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-15T17:00:00Z",
+      "match": "Atromitos Athens vs AEK Athens",
+      "competition": "Super League - Greece",
+      "commence_time": "2026-12-16T17:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.66,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.72,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "CE Europa vs Málaga",
+      "match": "Girona vs Alavés",
       "competition": "Copa del Rey",
-      "commence_time": "2026-12-15T18:00:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Zamora CF vs Real Betis",
-      "competition": "Copa del Rey",
-      "commence_time": "2026-12-15T18:00:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Barnsley vs Milton Keynes Dons",
-      "competition": "League 1",
-      "commence_time": "2026-12-15T19:45:00Z",
+      "commence_time": "2026-12-16T18:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.56,
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.83,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "1X2"
@@ -70,38 +95,12 @@
       "score": null
     },
     {
-      "match": "Colchester United vs Port Vale",
-      "competition": "League 2",
-      "commence_time": "2026-12-15T19:45:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.72,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Doncaster Rovers vs Oxford United",
-      "competition": "League 1",
-      "commence_time": "2026-12-15T19:45:00Z",
+      "match": "CD Castellón vs Albacete",
+      "competition": "Copa del Rey",
+      "commence_time": "2026-12-16T18:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.68,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Peterborough United vs Notts County",
-      "competition": "League 1",
-      "commence_time": "2026-12-15T19:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.77,
+        "cote": 1.65,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
