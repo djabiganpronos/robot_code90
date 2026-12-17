@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:42:43.685560+00:00",
+  "generated_at": "2026-12-17T04:18:17.693517+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -21,19 +21,32 @@
       "competition": "Saudi Pro League",
       "commence_time": "2026-12-17T16:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.41,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.54,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
+      "score": null
+    },
+    {
+      "match": "Kongsvinger vs HamKam",
+      "competition": "Eliteserien - Norway",
+      "commence_time": "2026-12-17T17:00:00Z",
+      "modele_a": null,
       "score": null
     },
     {
       "match": "Andorra CF vs Tenerife",
       "competition": "Copa del Rey",
       "commence_time": "2026-12-17T18:00:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "PLUS DE 2.25 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
       "score": null
     },
     {
@@ -42,7 +55,7 @@
       "commence_time": "2026-12-17T18:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.85,
+        "cote": 1.84,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -85,19 +98,6 @@
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Ajax vs Getafe",
-      "competition": "UEFA Europa Conference League",
-      "commence_time": "2026-12-17T20:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.0 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 85,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Over"
       },
       "score": null
     }
