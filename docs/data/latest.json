@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-18T03:38:47.059048+00:00",
+  "generated_at": "2026-12-18T11:52:40.973532+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Sydney FC vs Perth Glory",
-      "competition": "A-League",
-      "commence_time": "2026-12-18T08:40:00Z",
+      "match": "Al-Khaleej vs Diriyah Club",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-18T13:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.72,
+        "cote": 1.51,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -48,7 +48,7 @@
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.81,
+        "cote": 1.76,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -61,7 +61,7 @@
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE STADE DE REIMS",
-        "cote": 1.62,
+        "cote": 1.64,
         "indice_fixe": 78,
         "motif": "Cote domicile en fourchette favorite",
         "tendance_publique": "1X2"
@@ -74,7 +74,7 @@
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.48,
+        "cote": 1.47,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
