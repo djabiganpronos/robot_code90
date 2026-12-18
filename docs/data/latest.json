@@ -1,168 +1,215 @@
 {
-  "generated_at": "2026-12-18T17:15:50.348165+00:00",
+  "generated_at": "2026-12-18T21:30:00.512467+00:00",
   "erreur": null,
-  "nb_matchs": 13,
+  "nb_matchs": 18,
   "matchs": [
-    {
-      "match": "Amed SK vs Goztepe",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-18T17:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.75,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Nîmes Olympique vs Cannes",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-18T17:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.25 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Stade de Reims vs FC Rouen",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-18T17:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.51,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Kasimpasa SK vs Fenerbahce",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-18T17:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.82,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Nice vs Toulouse",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-18T17:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.75 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "1. FC Nürnberg vs VfL Osnabrück",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-18T17:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.5,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Eintracht Frankfurt vs SC Freiburg",
-      "competition": "Frauen-Bundesliga",
-      "commence_time": "2026-12-18T17:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.75,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "FC Energie Cottbus vs Holstein Kiel",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-18T17:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.65,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Frosinone vs Lazio",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-18T17:30:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "FC Viktoria Köln 1904 vs Waldhof Mannheim",
-      "competition": "3. Liga - Germany",
-      "commence_time": "2026-12-18T18:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.75,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "SC Telstar vs Willem II",
-      "competition": "Dutch Eredivisie",
-      "commence_time": "2026-12-18T19:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.67,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Bayern Munich vs Werder Bremen",
       "competition": "Bundesliga - Germany",
       "commence_time": "2026-12-18T19:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.75 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
+      "modele_a": null,
       "score": null
     },
     {
       "match": "Hellas Verona vs Cremonese",
       "competition": "Serie B - Italy",
-      "commence_time": "2026-12-18T19:30:00Z",
+      "commence_time": "2026-12-18T19:31:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.76,
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.05,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Aviron Bayonnais FC vs Angers",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.56,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Cambridge United vs Stevenage",
+      "competition": "League 1",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.12,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Clermont vs Red Star",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 5.5 BUTS",
+        "cote": 1.42,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "FC Versailles vs Nantes",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.4,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Lecce vs Inter Milan",
+      "competition": "Serie A - Italy",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 5.5 BUTS",
+        "cote": 1.52,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Royal Antwerp vs Leuven",
+      "competition": "Belgium First Div",
+      "commence_time": "2026-12-18T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.32,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "CA Pontarlier vs Saint Etienne",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-18T20:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.75 BUTS",
+        "cote": 1.78,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "West Bromwich Albion vs Sheffield United",
+      "competition": "Championship",
+      "commence_time": "2026-12-18T20:02:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.74,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Vancouver Whitecaps FC vs New England Revolution",
+      "competition": "MLS",
+      "commence_time": "2026-12-19T02:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.75 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Wellington Phoenix FC vs Auckland FC",
+      "competition": "A-League",
+      "commence_time": "2026-12-19T04:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "JEF United Chiba vs Cerezo Osaka",
+      "competition": "J League",
+      "commence_time": "2026-12-19T04:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.78,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Kyoto Purple Sanga vs Fagiano Okayama",
+      "competition": "J League",
+      "commence_time": "2026-12-19T04:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.68,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Mito HollyHock vs FC Tokyo",
+      "competition": "J League",
+      "commence_time": "2026-12-19T05:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Nagoya Grampus vs Hiroshima Sanfrecce FC",
+      "competition": "J League",
+      "commence_time": "2026-12-19T05:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Avispa Fukuoka vs Shimizu S Pulse",
+      "competition": "J League",
+      "commence_time": "2026-12-19T05:30:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "V-Varen Nagasaki vs Urawa Red Diamonds",
+      "competition": "J League",
+      "commence_time": "2026-12-19T05:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.0 BUTS",
+        "cote": 1.68,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
       },
       "score": null
     }
