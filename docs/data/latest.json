@@ -1,43 +1,17 @@
 {
-  "generated_at": "2026-12-18T11:52:40.973532+00:00",
+  "generated_at": "2026-12-18T17:15:50.348165+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 13,
   "matchs": [
-    {
-      "match": "Al-Khaleej vs Diriyah Club",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-18T13:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.51,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Al-Taawoun vs Al-Faisaly KSA FC",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-18T14:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.68,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Amed SK vs Goztepe",
       "competition": "Turkey Super League",
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -47,10 +21,10 @@
       "competition": "Coupe de France",
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.76,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 3.25 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -60,10 +34,10 @@
       "competition": "Coupe de France",
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
-        "pari": "VICTOIRE STADE DE REIMS",
-        "cote": 1.64,
-        "indice_fixe": 78,
-        "motif": "Cote domicile en fourchette favorite",
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.51,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "1X2"
       },
       "score": null
@@ -73,10 +47,10 @@
       "competition": "Turkey Super League",
       "commence_time": "2026-12-18T17:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.47,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 3.0 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -85,7 +59,13 @@
       "match": "Nice vs Toulouse",
       "competition": "Coupe de France",
       "commence_time": "2026-12-18T17:00:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "PLUS DE 2.75 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
       "score": null
     },
     {
@@ -93,8 +73,93 @@
       "competition": "Bundesliga 2 - Germany",
       "commence_time": "2026-12-18T17:30:00Z",
       "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.5,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Eintracht Frankfurt vs SC Freiburg",
+      "competition": "Frauen-Bundesliga",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.54,
+        "cote": 1.75,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "FC Energie Cottbus vs Holstein Kiel",
+      "competition": "Bundesliga 2 - Germany",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.65,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Frosinone vs Lazio",
+      "competition": "Serie A - Italy",
+      "commence_time": "2026-12-18T17:30:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "FC Viktoria Köln 1904 vs Waldhof Mannheim",
+      "competition": "3. Liga - Germany",
+      "commence_time": "2026-12-18T18:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "SC Telstar vs Willem II",
+      "competition": "Dutch Eredivisie",
+      "commence_time": "2026-12-18T19:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.67,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Bayern Munich vs Werder Bremen",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-18T19:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.75 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Hellas Verona vs Cremonese",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-18T19:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.76,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
