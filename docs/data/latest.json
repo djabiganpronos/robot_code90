@@ -1,67 +1,28 @@
 {
-  "generated_at": "2026-12-19T11:22:33.082081+00:00",
+  "generated_at": "2026-12-19T16:24:43.572868+00:00",
   "erreur": null,
-  "nb_matchs": 10,
+  "nb_matchs": 55,
   "matchs": [
     {
-      "match": "Torku Konyaspor vs Eyüpspor",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-19T10:30:00Z",
+      "match": "FSV Mainz 05 vs 1. FC Köln",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.08,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "FC Limonest vs Annecy FC",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T14:30:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.67,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "1. FC Köln vs VfB Stuttgart",
-      "competition": "Frauen-Bundesliga",
-      "commence_time": "2026-12-19T11:01:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.67,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "VfL Wolfsburg vs Arminia Bielefeld",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-19T12:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.63,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Karlsruher SC vs Dynamo Dresden",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-19T12:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.6,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "FC St. Pauli vs Hertha Berlin",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-19T12:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.54,
+        "cote": 1.62,
         "indice_fixe": 88,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Over"
@@ -69,11 +30,102 @@
       "score": null
     },
     {
-      "match": "Les Ulis vs Saint-Ouen-l'Aumône",
+      "match": "Augsburg vs SC Paderborn",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 5.5 BUTS",
+        "cote": 1.15,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Bayer Leverkusen vs Eintracht Frankfurt",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.43,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "FC Chambly Oise vs SAS Épinal",
       "competition": "Coupe de France",
-      "commence_time": "2026-12-19T12:00:00Z",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.09,
+        "indice_fixe": 88,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Over"
+      },
+      "score": null
+    },
+    {
+      "match": "Saint-Pryvé Saint-Hilaire vs Orléans",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.53,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Thaon vs US Quevilly-Rouen",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T14:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.1,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Elversberg vs Hamburger SV",
+      "competition": "Bundesliga - Germany",
+      "commence_time": "2026-12-19T14:31:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.12,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Accrington Stanley vs Chesterfield FC",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.5,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Grimsby Town vs Barnet",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.0 BUTS",
         "cote": 1.82,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
@@ -82,25 +134,25 @@
       "score": null
     },
     {
-      "match": "Barnsley vs Huddersfield Town",
+      "match": "Southampton vs Blackburn Rovers",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 4.5 BUTS",
+        "cote": 1.26,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Blackpool vs Burton Albion",
       "competition": "League 1",
-      "commence_time": "2026-12-19T12:30:00Z",
+      "commence_time": "2026-12-19T15:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.57,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Birmingham City vs West Ham United",
-      "competition": "Championship",
-      "commence_time": "2026-12-19T12:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.68,
+        "pari": "PLUS DE 0.5 BUTS",
+        "cote": 1.49,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -108,28 +160,537 @@
       "score": null
     },
     {
-      "match": "Watford vs Bolton Wanderers",
-      "competition": "Championship",
-      "commence_time": "2026-12-19T12:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.72,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Brentford vs Newcastle United",
+      "match": "Bournemouth vs Coventry City",
       "competition": "EPL",
-      "commence_time": "2026-12-19T12:30:00Z",
+      "commence_time": "2026-12-19T15:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
+        "pari": "PLUS DE 1.5 BUTS",
         "cote": 1.57,
+        "indice_fixe": 85,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Over"
+      },
+      "score": null
+    },
+    {
+      "match": "Bromley FC vs Bradford City",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.63,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Rochdale vs Bristol Rovers",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 0.75 BUTS",
+        "cote": 1.74,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Burnley vs Stoke City",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 4.5 BUTS",
+        "cote": 1.36,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Gillingham vs Cheltenham Town",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 0.75 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "York City vs Crawley Town",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.38,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Derby County vs Lincoln City",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.51,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Wycombe Wanderers vs Doncaster Rovers",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 0.5 BUTS",
+        "cote": 1.38,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Motherwell vs Dundee FC",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.37,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "St Mirren vs Falkirk F.C.",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.0 BUTS",
+        "cote": 1.55,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Leeds United vs Fulham",
+      "competition": "EPL",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.0 BUTS",
+        "cote": 1.74,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Hibernian vs St Johnstone",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Manchester City vs Hull City",
+      "competition": "EPL",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.62,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "SK Beveren vs KV Mechelen",
+      "competition": "Belgium First Div",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.57,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Reading vs Leicester City",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.35,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Volos FC vs Levadiakos",
+      "competition": "Super League - Greece",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 4.5 BUTS",
+        "cote": 1.8,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Leyton Orient vs Notts County",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.62,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Plymouth Argyle vs Mansfield Town",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.49,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Middlesbrough vs Portsmouth",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.4,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Stockport County FC vs Milton Keynes Dons",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 0.5 BUTS",
+        "cote": 1.43,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Newport County vs Oldham Athletic",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Wimbledon vs Oxford United",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.4,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Wigan Athletic vs Peterborough United",
+      "competition": "League 1",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.44,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Port Vale vs Rotherham United",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.5,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Wrexham AFC vs Queens Park Rangers",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.56,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Walsall vs Shrewsbury Town",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.38,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Swindon Town vs Tranmere Rovers",
+      "competition": "League 2",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.47,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Dundee United vs Kilmarnock",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-19T15:01:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.0 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Norwich City vs Wolverhampton Wanderers",
+      "competition": "Championship",
+      "commence_time": "2026-12-19T15:01:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.41,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "AD Ceuta FC vs SD Eibar",
+      "competition": "La Liga 2 - Spain",
+      "commence_time": "2026-12-19T15:15:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.55,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Valencia vs Espanyol",
+      "competition": "La Liga - Spain",
+      "commence_time": "2026-12-19T15:18:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.7,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Excelsior vs AZ Alkmaar",
+      "competition": "Dutch Eredivisie",
+      "commence_time": "2026-12-19T15:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "SV Meppen vs FC Ingolstadt 04",
+      "competition": "3. Liga - Germany",
+      "commence_time": "2026-12-19T15:30:46Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.55,
+        "indice_fixe": 85,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Over"
+      },
+      "score": null
+    },
+    {
+      "match": "Galatasaray vs Alanyaspor",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-19T16:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Empoli vs Sampdoria",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-19T16:16:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.6,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "AC Milan vs Como",
+      "competition": "Serie A - Italy",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.0 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Cosne UCS vs Auxerre",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 4.5 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Châteaubriant vs Brest",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "FC Lausanne-Sport vs FC St Gallen",
+      "competition": "Swiss Superleague",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Grasshopper Zürich vs FC Luzern",
+      "competition": "Swiss Superleague",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 88,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Over"
+      },
+      "score": null
+    },
+    {
+      "match": "FC Saint-Paul-En-Jarez vs Troyes",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 6.5 BUTS",
+        "cote": 1.84,
+        "indice_fixe": 88,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Over"
+      },
+      "score": null
+    },
+    {
+      "match": "Lannion FC vs Le Mans FC",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.0 BUTS",
+        "cote": 1.76,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Racing Club de France vs Le Havre",
+      "competition": "Coupe de France",
+      "commence_time": "2026-12-19T17:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.8,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
       },
       "score": null
     }
