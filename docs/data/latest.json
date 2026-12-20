@@ -1,113 +1,8 @@
 {
-  "generated_at": "2026-12-19T20:47:53.095036+00:00",
+  "generated_at": "2026-12-20T03:15:57.862459+00:00",
   "erreur": null,
-  "nb_matchs": 17,
+  "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "VfL Bochum vs 1. FC Magdeburg",
-      "competition": "Bundesliga 2 - Germany",
-      "commence_time": "2026-12-19T19:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.4,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "AS Roma vs Juventus",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-19T19:45:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Charleroi vs Genk",
-      "competition": "Belgium First Div",
-      "commence_time": "2026-12-19T19:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.7,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Lommel SK vs RAAL La Louvière",
-      "competition": "Belgium First Div",
-      "commence_time": "2026-12-19T19:45:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.65,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "La Saint-Pierre Milizac vs Paris Saint Germain",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-19T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 5.25 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Almería vs Real Valladolid CF",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-19T20:01:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.73,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "FC Utrecht vs Heerenveen",
-      "competition": "Dutch Eredivisie",
-      "commence_time": "2026-12-19T20:03:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 1.5 BUTS",
-        "cote": 1.57,
-        "indice_fixe": 85,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Over"
-      },
-      "score": null
-    },
-    {
-      "match": "Barcelona vs Real Sociedad",
-      "competition": "La Liga - Spain",
-      "commence_time": "2026-12-19T20:04:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Arouca vs Casa Pia",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-19T20:32:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.43,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Adelaide United vs Newcastle Jets FC",
       "competition": "A-League",
@@ -143,7 +38,7 @@
         "cote": 1.36,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
+        "tendance_publique": "1X2"
       },
       "score": null
     },
@@ -160,10 +55,10 @@
       "commence_time": "2026-12-20T12:00:00Z",
       "modele_a": {
         "pari": "VICTOIRE CELTIC",
-        "cote": 1.49,
-        "indice_fixe": 84,
+        "cote": 1.5,
+        "indice_fixe": 78,
         "motif": "Cote extérieur en fourchette favorite",
-        "tendance_publique": "Neutre"
+        "tendance_publique": "Over"
       },
       "score": null
     },
