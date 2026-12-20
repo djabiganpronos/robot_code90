@@ -1,229 +1,125 @@
 {
-  "generated_at": "2026-12-20T16:39:40.395826+00:00",
+  "generated_at": "2026-12-20T20:59:53.202991+00:00",
   "erreur": null,
-  "nb_matchs": 29,
+  "nb_matchs": 14,
   "matchs": [
     {
-      "match": "Hamburger SV vs Bayern Munich",
-      "competition": "Frauen-Bundesliga",
-      "commence_time": "2026-12-20T15:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.65,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Sint Truiden vs KV Kortrijk",
-      "competition": "Belgium First Div",
-      "commence_time": "2026-12-20T15:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 6.5 BUTS",
-        "cote": 1.67,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Olympiakos Piraeus vs Panetolikos Agrinio",
-      "competition": "Super League - Greece",
-      "commence_time": "2026-12-20T15:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.6,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Celta Vigo vs Atlético Madrid",
-      "competition": "La Liga - Spain",
-      "commence_time": "2026-12-20T15:15:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 1.5 BUTS",
-        "cote": 1.66,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Tenerife vs Oviedo",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-20T15:16:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 0.5 BUTS",
-        "cote": 1.64,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Servette vs BSC Young Boys",
-      "competition": "Swiss Superleague",
-      "commence_time": "2026-12-20T15:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.75,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "FC Thun vs FC Sion",
-      "competition": "Swiss Superleague",
-      "commence_time": "2026-12-20T15:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 1.5 BUTS",
-        "cote": 1.68,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Panathinaikos vs Iraklis FC",
-      "competition": "Super League - Greece",
-      "commence_time": "2026-12-20T15:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "SC Verl vs TSV Havelse",
-      "competition": "3. Liga - Germany",
-      "commence_time": "2026-12-20T15:30:30Z",
-      "modele_a": {
-        "pari": "PLUS DE 5.5 BUTS",
-        "cote": 1.7,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Nacional vs Moreirense FC",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-20T15:31:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.38,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Go Ahead Eagles vs Ajax",
+      "match": "PSV Eindhoven vs FC Zwolle",
       "competition": "Dutch Eredivisie",
-      "commence_time": "2026-12-20T15:46:00Z",
+      "commence_time": "2026-12-20T19:02:00Z",
       "modele_a": {
-        "pari": "PLUS DE 1.5 BUTS",
-        "cote": 1.42,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Besiktas JK vs Çaykur Rizespor",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-20T16:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.58,
-        "indice_fixe": 82,
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.14,
+        "indice_fixe": 88,
         "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Palermo vs Virtus Entella",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-20T16:17:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.72,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "OFI Crete vs Kalamata FC",
-      "competition": "Super League - Greece",
-      "commence_time": "2026-12-20T16:29:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.55,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "VSJB FC vs AS Monaco",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-20T16:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 5.25 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Arsenal vs Manchester United",
-      "competition": "EPL",
-      "commence_time": "2026-12-20T16:30:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE ARSENAL",
-        "cote": 1.4,
-        "indice_fixe": 84,
-        "motif": "Cote domicile en fourchette favorite",
         "tendance_publique": "Over"
       },
       "score": null
     },
     {
-      "match": "FC Fleury 91 vs Concarneau",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-20T16:30:00Z",
+      "match": "Atalanta BC vs Napoli",
+      "competition": "Serie A - Italy",
+      "commence_time": "2026-12-20T19:45:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE NAPOLI",
+        "cote": 1.48,
+        "indice_fixe": 84,
+        "motif": "Cote extérieur en fourchette favorite",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Deportivo La Coruña vs Real Madrid",
+      "competition": "La Liga - Spain",
+      "commence_time": "2026-12-20T20:00:00Z",
       "modele_a": null,
       "score": null
     },
     {
-      "match": "Endoume vs FBBP 01",
+      "match": "RC Lens vs US Reipertswiller",
       "competition": "Coupe de France",
-      "commence_time": "2026-12-20T16:30:00Z",
+      "commence_time": "2026-12-20T20:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.75 BUTS",
+        "pari": "MOINS DE 5.5 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "CD Castellón vs Granada CF",
+      "competition": "La Liga 2 - Spain",
+      "commence_time": "2026-12-20T20:01:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.76,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Santa Clara vs Vitória SC",
+      "competition": "Primeira Liga - Portugal",
+      "commence_time": "2026-12-20T20:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 1.5 BUTS",
+        "cote": 1.56,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Macarthur FC vs Central Coast Mariners",
+      "competition": "A-League",
+      "commence_time": "2026-12-21T08:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.75 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Al-Riyadh vs Al-Hilal",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-21T14:45:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.62,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Al-Ittihad vs Al-Shabab",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-21T17:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.54,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "HamKam vs Kongsvinger",
+      "competition": "Eliteserien - Norway",
+      "commence_time": "2026-12-21T17:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.25 BUTS",
         "cote": 1.85,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
@@ -232,25 +128,12 @@
       "score": null
     },
     {
-      "match": "FC Bressuire vs Les Genêts d'Anglet",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-20T16:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.75 BUTS",
-        "cote": 1.78,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "US Saint-Omer vs Racing Besançon",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-20T16:30:00Z",
+      "match": "Trabzonspor vs Kocaelispor",
+      "competition": "Turkey Super League",
+      "commence_time": "2026-12-21T17:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.8,
+        "cote": 1.61,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -258,12 +141,12 @@
       "score": null
     },
     {
-      "match": "Union Berlin vs TSG Hoffenheim",
-      "competition": "Bundesliga - Germany",
-      "commence_time": "2026-12-20T16:30:00Z",
+      "match": "VfL Wolfsburg vs Union Berlin",
+      "competition": "Frauen-Bundesliga",
+      "commence_time": "2026-12-21T17:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.7,
+        "cote": 1.45,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -271,99 +154,27 @@
       "score": null
     },
     {
-      "match": "Genoa vs Udinese",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-20T17:00:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "Aris Thessaloniki vs AEK Athens",
-      "competition": "Super League - Greece",
-      "commence_time": "2026-12-20T17:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.74,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Alavés vs Elche CF",
-      "competition": "La Liga - Spain",
-      "commence_time": "2026-12-20T17:30:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE ALAVÉS",
-        "cote": 1.8,
-        "indice_fixe": 78,
-        "motif": "Cote domicile en fourchette favorite",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Andorra CF vs Cádiz CF",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-20T17:30:00Z",
+      "match": "Rio Ave FC vs Benfica",
+      "competition": "Primeira Liga - Portugal",
+      "commence_time": "2026-12-21T18:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.65,
+        "cote": 1.27,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "FSV Mainz 05 vs Bayer Leverkusen",
-      "competition": "Frauen-Bundesliga",
-      "commence_time": "2026-12-20T17:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.8,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "Union Saint-Gilloise vs Club Brugge",
-      "competition": "Belgium First Div",
-      "commence_time": "2026-12-20T17:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.62,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Getafe vs Levante",
-      "competition": "La Liga - Spain",
-      "commence_time": "2026-12-20T17:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.63,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Sporting Gijón vs Leganés",
+      "match": "Celta Fortuna vs CD Eldense",
       "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-20T17:30:00Z",
+      "commence_time": "2026-12-21T19:30:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.71,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.8,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
