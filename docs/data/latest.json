@@ -1,89 +1,17 @@
 {
-  "generated_at": "2026-12-20T20:59:53.202991+00:00",
+  "generated_at": "2026-12-21T03:38:01.777482+00:00",
   "erreur": null,
-  "nb_matchs": 14,
+  "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "PSV Eindhoven vs FC Zwolle",
-      "competition": "Dutch Eredivisie",
-      "commence_time": "2026-12-20T19:02:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 1.5 BUTS",
-        "cote": 1.14,
-        "indice_fixe": 88,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Over"
-      },
-      "score": null
-    },
-    {
-      "match": "Atalanta BC vs Napoli",
-      "competition": "Serie A - Italy",
-      "commence_time": "2026-12-20T19:45:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE NAPOLI",
-        "cote": 1.48,
-        "indice_fixe": 84,
-        "motif": "Cote extérieur en fourchette favorite",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Deportivo La Coruña vs Real Madrid",
-      "competition": "La Liga - Spain",
-      "commence_time": "2026-12-20T20:00:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "RC Lens vs US Reipertswiller",
-      "competition": "Coupe de France",
-      "commence_time": "2026-12-20T20:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 5.5 BUTS",
-        "cote": 1.82,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "CD Castellón vs Granada CF",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-20T20:01:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 1.5 BUTS",
-        "cote": 1.76,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Santa Clara vs Vitória SC",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-20T20:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 1.5 BUTS",
-        "cote": 1.56,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Macarthur FC vs Central Coast Mariners",
       "competition": "A-League",
       "commence_time": "2026-12-21T08:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.75 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 3.0 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -133,7 +61,7 @@
       "commence_time": "2026-12-21T17:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.61,
+        "cote": 1.65,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -162,7 +90,7 @@
         "cote": 1.27,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
+        "tendance_publique": "1X2"
       },
       "score": null
     },
