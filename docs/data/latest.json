@@ -1,80 +1,74 @@
 {
-  "generated_at": "2026-12-21T13:59:24.097441+00:00",
+  "generated_at": "2026-12-21T23:58:09.544439+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Al-Riyadh vs Al-Hilal",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-21T14:45:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.74,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Al-Ittihad vs Al-Shabab",
-      "competition": "Saudi Pro League",
-      "commence_time": "2026-12-21T17:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.54,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "HamKam vs Kongsvinger",
-      "competition": "Eliteserien - Norway",
-      "commence_time": "2026-12-21T17:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE HAMKAM",
-        "cote": 1.52,
-        "indice_fixe": 78,
-        "motif": "Cote domicile en fourchette favorite",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Trabzonspor vs Kocaelispor",
-      "competition": "Turkey Super League",
-      "commence_time": "2026-12-21T17:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.72,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "VfL Wolfsburg vs Union Berlin",
-      "competition": "Frauen-Bundesliga",
-      "commence_time": "2026-12-21T17:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.36,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Rio Ave FC vs Benfica",
+      "match": "Braga vs Académico de Viseu",
       "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-21T18:45:00Z",
+      "commence_time": "2026-12-22T18:45:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE BRAGA",
+        "cote": 1.4,
+        "indice_fixe": 84,
+        "motif": "Cote domicile en fourchette favorite",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Wycombe Wanderers vs Arsenal U21",
+      "competition": "EFL Trophy",
+      "commence_time": "2026-12-22T19:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.75 BUTS",
+        "cote": 1.84,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Barnet vs Leicester City",
+      "competition": "EFL Trophy",
+      "commence_time": "2026-12-22T19:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.71,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Notts County vs Blackpool",
+      "competition": "EFL Trophy",
+      "commence_time": "2026-12-22T19:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.5,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Luton vs Crystal Palace U21",
+      "competition": "EFL Trophy",
+      "commence_time": "2026-12-22T19:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Mansfield Town vs Leyton Orient",
+      "competition": "League 1",
+      "commence_time": "2026-12-22T19:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.21,
+        "cote": 1.63,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "1X2"
@@ -82,23 +76,23 @@
       "score": null
     },
     {
-      "match": "Celta Fortuna vs CD Eldense",
-      "competition": "La Liga 2 - Spain",
-      "commence_time": "2026-12-21T19:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.8,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
+      "match": "Sporting Lisbon vs Estoril",
+      "competition": "Primeira Liga - Portugal",
+      "commence_time": "2026-12-22T20:45:00Z",
+      "modele_a": null,
       "score": null
     },
     {
-      "match": "Chelsea vs Aston Villa",
-      "competition": "EPL",
-      "commence_time": "2026-12-21T20:00:00Z",
-      "modele_a": null,
+      "match": "Olympiakos Piraeus vs AEK Athens",
+      "competition": "Super League - Greece",
+      "commence_time": "2026-12-23T18:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
       "score": null
     }
   ],
