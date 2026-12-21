@@ -1,30 +1,17 @@
 {
-  "generated_at": "2026-12-21T03:38:01.777482+00:00",
+  "generated_at": "2026-12-21T13:59:24.097441+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Macarthur FC vs Central Coast Mariners",
-      "competition": "A-League",
-      "commence_time": "2026-12-21T08:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Al-Riyadh vs Al-Hilal",
       "competition": "Saudi Pro League",
       "commence_time": "2026-12-21T14:45:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.62,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.74,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -47,11 +34,11 @@
       "competition": "Eliteserien - Norway",
       "commence_time": "2026-12-21T17:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.25 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
+        "pari": "VICTOIRE HAMKAM",
+        "cote": 1.52,
+        "indice_fixe": 78,
+        "motif": "Cote domicile en fourchette favorite",
+        "tendance_publique": "1X2"
       },
       "score": null
     },
@@ -61,7 +48,7 @@
       "commence_time": "2026-12-21T17:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.65,
+        "cote": 1.72,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -74,10 +61,10 @@
       "commence_time": "2026-12-21T17:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.45,
+        "cote": 1.36,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
+        "tendance_publique": "1X2"
       },
       "score": null
     },
@@ -87,7 +74,7 @@
       "commence_time": "2026-12-21T18:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.27,
+        "cote": 1.21,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "1X2"
@@ -105,6 +92,13 @@
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
+      "score": null
+    },
+    {
+      "match": "Chelsea vs Aston Villa",
+      "competition": "EPL",
+      "commence_time": "2026-12-21T20:00:00Z",
+      "modele_a": null,
       "score": null
     }
   ],
