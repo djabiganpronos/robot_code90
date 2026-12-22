@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:53:38.972894+00:00",
+  "generated_at": "2026-12-22T13:20:10.919519+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -9,7 +9,7 @@
       "commence_time": "2026-12-22T18:45:00Z",
       "modele_a": {
         "pari": "VICTOIRE BRAGA",
-        "cote": 1.4,
+        "cote": 1.45,
         "indice_fixe": 84,
         "motif": "Cote domicile en fourchette favorite",
         "tendance_publique": "Neutre"
@@ -21,10 +21,10 @@
       "competition": "EFL Trophy",
       "commence_time": "2026-12-22T19:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.75 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "VICTOIRE WYCOMBE WANDERERS",
+        "cote": 1.44,
+        "indice_fixe": 84,
+        "motif": "Cote domicile en fourchette favorite",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -35,7 +35,7 @@
       "commence_time": "2026-12-22T19:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.57,
+        "cote": 1.52,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -47,10 +47,10 @@
       "competition": "EFL Trophy",
       "commence_time": "2026-12-22T19:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.42,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.71,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -59,7 +59,13 @@
       "match": "Luton vs Crystal Palace U21",
       "competition": "EFL Trophy",
       "commence_time": "2026-12-22T19:00:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "MOINS DE 4.25 BUTS",
+        "cote": 1.81,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
       "score": null
     },
     {
