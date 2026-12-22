@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:58:09.544439+00:00",
+  "generated_at": "2026-12-22T05:53:38.972894+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -22,7 +22,7 @@
       "commence_time": "2026-12-22T19:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.75 BUTS",
-        "cote": 1.84,
+        "cote": 1.85,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -35,7 +35,7 @@
       "commence_time": "2026-12-22T19:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.71,
+        "cote": 1.57,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -48,7 +48,7 @@
       "commence_time": "2026-12-22T19:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.5,
+        "cote": 1.42,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
