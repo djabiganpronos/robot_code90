@@ -1,91 +1,19 @@
 {
-  "generated_at": "2026-12-22T13:20:10.919519+00:00",
+  "generated_at": "2026-12-22T22:41:27.658132+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 9,
   "matchs": [
-    {
-      "match": "Braga vs Académico de Viseu",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-22T18:45:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE BRAGA",
-        "cote": 1.45,
-        "indice_fixe": 84,
-        "motif": "Cote domicile en fourchette favorite",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Wycombe Wanderers vs Arsenal U21",
-      "competition": "EFL Trophy",
-      "commence_time": "2026-12-22T19:00:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE WYCOMBE WANDERERS",
-        "cote": 1.44,
-        "indice_fixe": 84,
-        "motif": "Cote domicile en fourchette favorite",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Barnet vs Leicester City",
-      "competition": "EFL Trophy",
-      "commence_time": "2026-12-22T19:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.52,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Notts County vs Blackpool",
-      "competition": "EFL Trophy",
-      "commence_time": "2026-12-22T19:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.71,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Luton vs Crystal Palace U21",
-      "competition": "EFL Trophy",
-      "commence_time": "2026-12-22T19:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.25 BUTS",
-        "cote": 1.81,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Mansfield Town vs Leyton Orient",
-      "competition": "League 1",
-      "commence_time": "2026-12-22T19:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.63,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
     {
       "match": "Sporting Lisbon vs Estoril",
       "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-22T20:45:00Z",
-      "modele_a": null,
+      "commence_time": "2026-12-22T20:50:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.5,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
       "score": null
     },
     {
@@ -97,6 +25,91 @@
         "cote": 1.79,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Western Sydney Wanderers vs Newcastle Jets FC",
+      "competition": "A-League",
+      "commence_time": "2026-12-26T08:40:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Aston Villa vs Leeds United",
+      "competition": "EPL",
+      "commence_time": "2026-12-26T12:30:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Bolton Wanderers vs Burnley",
+      "competition": "Championship",
+      "commence_time": "2026-12-26T12:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.61,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Club Brugge vs Charleroi",
+      "competition": "Belgium First Div",
+      "commence_time": "2026-12-26T12:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.77,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Sheffield United vs Middlesbrough",
+      "competition": "Championship",
+      "commence_time": "2026-12-26T12:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.72,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "St Johnstone vs Aberdeen",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-26T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.68,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Tranmere Rovers vs Accrington Stanley",
+      "competition": "League 2",
+      "commence_time": "2026-12-26T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
