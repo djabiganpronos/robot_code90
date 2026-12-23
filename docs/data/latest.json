@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-23T12:58:39.522755+00:00",
+  "generated_at": "2026-12-23T22:29:16.884109+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Olympiakos Piraeus vs AEK Athens",
-      "competition": "Super League - Greece",
-      "commence_time": "2026-12-23T18:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Western Sydney Wanderers vs Newcastle Jets FC",
       "competition": "A-League",
@@ -23,9 +10,9 @@
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
         "cote": 1.83,
-        "indice_fixe": 82,
+        "indice_fixe": 88,
         "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
+        "tendance_publique": "Over"
       },
       "score": null
     },
@@ -42,10 +29,10 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.61,
-        "indice_fixe": 78,
+        "cote": 1.62,
+        "indice_fixe": 85,
         "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
+        "tendance_publique": "Over"
       },
       "score": null
     },
@@ -55,7 +42,7 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.75,
+        "cote": 1.78,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -98,6 +85,19 @@
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Barnet vs Colchester United",
+      "competition": "League 2",
+      "commence_time": "2026-12-26T15:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.66,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
       },
       "score": null
     }
