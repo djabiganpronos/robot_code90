@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-22T22:41:27.658132+00:00",
+  "generated_at": "2026-12-23T04:28:16.210285+00:00",
   "erreur": null,
-  "nb_matchs": 9,
+  "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Sporting Lisbon vs Estoril",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-22T20:50:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.5,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
     {
       "match": "Olympiakos Piraeus vs AEK Athens",
       "competition": "Super League - Greece",
