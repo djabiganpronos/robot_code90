@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:29:16.884109+00:00",
+  "generated_at": "2026-12-24T04:34:59.353063+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -9,7 +9,7 @@
       "commence_time": "2026-12-26T08:40:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.83,
+        "cote": 1.85,
         "indice_fixe": 88,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Over"
