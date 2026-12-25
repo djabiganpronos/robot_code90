@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:25:22.964667+00:00",
+  "generated_at": "2026-12-25T04:14:40.338935+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
@@ -29,7 +29,7 @@
       "commence_time": "2026-12-26T12:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.62,
+        "cote": 1.61,
         "indice_fixe": 85,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Over"
