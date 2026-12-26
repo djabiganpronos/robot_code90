@@ -1,22 +1,28 @@
 {
-  "generated_at": "2026-12-26T12:16:55.901299+00:00",
+  "generated_at": "2026-12-26T21:17:42.337781+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 11,
   "matchs": [
     {
-      "match": "Aston Villa vs Leeds United",
-      "competition": "EPL",
-      "commence_time": "2026-12-26T12:30:00Z",
-      "modele_a": null,
+      "match": "RAAL La Louvière vs SK Beveren",
+      "competition": "Belgium First Div",
+      "commence_time": "2026-12-26T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 1.5 BUTS",
+        "cote": 1.74,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
       "score": null
     },
     {
-      "match": "Bolton Wanderers vs Burnley",
-      "competition": "Championship",
-      "commence_time": "2026-12-26T12:30:00Z",
+      "match": "Standard Liege vs Union Saint-Gilloise",
+      "competition": "Belgium First Div",
+      "commence_time": "2026-12-26T19:45:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.62,
+        "pari": "PLUS DE 0.5 BUTS",
+        "cote": 1.67,
         "indice_fixe": 85,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Over"
@@ -24,12 +30,32 @@
       "score": null
     },
     {
-      "match": "Club Brugge vs Charleroi",
-      "competition": "Belgium First Div",
-      "commence_time": "2026-12-26T12:30:00Z",
+      "match": "Newcastle United vs Manchester City",
+      "competition": "EPL",
+      "commence_time": "2026-12-26T20:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE MANCHESTER CITY",
+        "cote": 1.39,
+        "indice_fixe": 84,
+        "motif": "Cote extérieur en fourchette favorite",
+        "tendance_publique": "Over"
+      },
+      "score": null
+    },
+    {
+      "match": "Melbourne City vs Auckland FC",
+      "competition": "A-League",
+      "commence_time": "2026-12-27T07:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Adelaide United vs Central Coast Mariners",
+      "competition": "A-League",
+      "commence_time": "2026-12-27T09:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.82,
+        "cote": 1.73,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -37,67 +63,80 @@
       "score": null
     },
     {
-      "match": "Sheffield United vs Middlesbrough",
-      "competition": "Championship",
-      "commence_time": "2026-12-26T12:30:00Z",
+      "match": "Modena vs Palermo",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-27T11:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.78,
-        "indice_fixe": 78,
+        "cote": 1.71,
+        "indice_fixe": 85,
         "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
+        "tendance_publique": "Over"
       },
       "score": null
     },
     {
-      "match": "St Johnstone vs Aberdeen",
+      "match": "Hearts vs Hibernian",
       "competition": "Premiership - Scotland",
-      "commence_time": "2026-12-26T15:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.71,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Tranmere Rovers vs Accrington Stanley",
-      "competition": "League 2",
-      "commence_time": "2026-12-26T15:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.71,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Barnet vs Colchester United",
-      "competition": "League 2",
-      "commence_time": "2026-12-26T15:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.63,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Mansfield Town vs Barnsley",
-      "competition": "League 1",
-      "commence_time": "2026-12-26T15:00:00Z",
+      "commence_time": "2026-12-27T12:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.67,
+        "cote": 1.57,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Anderlecht vs Sint Truiden",
+      "competition": "Belgium First Div",
+      "commence_time": "2026-12-27T12:30:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.54,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Arezzo vs Vicenza",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-27T14:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.56,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Cremonese vs Ascoli",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-27T14:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.67,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Virtus Entella vs Benevento",
+      "competition": "Serie B - Italy",
+      "commence_time": "2026-12-27T14:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.65,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
       },
       "score": null
     }
