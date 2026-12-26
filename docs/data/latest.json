@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-26T04:12:52.171668+00:00",
+  "generated_at": "2026-12-26T12:16:55.901299+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Western Sydney Wanderers vs Newcastle Jets FC",
-      "competition": "A-League",
-      "commence_time": "2026-12-26T08:40:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.77,
-        "indice_fixe": 85,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Over"
-      },
-      "score": null
-    },
     {
       "match": "Aston Villa vs Leeds United",
       "competition": "EPL",
@@ -68,7 +55,7 @@
       "commence_time": "2026-12-26T15:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.68,
+        "cote": 1.71,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "1X2"
@@ -81,7 +68,7 @@
       "commence_time": "2026-12-26T15:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.76,
+        "cote": 1.71,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -94,10 +81,23 @@
       "commence_time": "2026-12-26T15:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.64,
+        "cote": 1.63,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Mansfield Town vs Barnsley",
+      "competition": "League 1",
+      "commence_time": "2026-12-26T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.67,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
       },
       "score": null
     }
