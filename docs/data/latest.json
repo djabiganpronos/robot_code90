@@ -1,93 +1,28 @@
 {
-  "generated_at": "2026-12-27T12:30:51.401019+00:00",
+  "generated_at": "2026-12-27T21:47:45.771500+00:00",
   "erreur": null,
-  "nb_matchs": 10,
+  "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Modena vs Palermo",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-27T11:32:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.7,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Hearts vs Hibernian",
-      "competition": "Premiership - Scotland",
-      "commence_time": "2026-12-27T12:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 1.5 BUTS",
-        "cote": 1.5,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Anderlecht vs Sint Truiden",
-      "competition": "Belgium First Div",
-      "commence_time": "2026-12-27T12:34:00Z",
+      "match": "Sydney FC vs Macarthur FC",
+      "competition": "A-League",
+      "commence_time": "2026-12-28T08:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.53,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Arezzo vs Vicenza",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-27T14:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.56,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Cremonese vs Ascoli",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-27T14:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.67,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Virtus Entella vs Benevento",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-27T14:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
         "cote": 1.62,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "Südtirol vs Carrarese",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-27T14:00:00Z",
+      "match": "CS Maritimo vs Braga",
+      "competition": "Primeira Liga - Portugal",
+      "commence_time": "2026-12-28T18:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.58,
+        "cote": 1.77,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -95,42 +30,63 @@
       "score": null
     },
     {
-      "match": "Coventry City vs Chelsea",
-      "competition": "EPL",
-      "commence_time": "2026-12-27T14:00:00Z",
+      "match": "Gil Vicente vs Arouca",
+      "competition": "Primeira Liga - Portugal",
+      "commence_time": "2026-12-28T18:45:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "FC Porto vs Nacional",
+      "competition": "Primeira Liga - Portugal",
+      "commence_time": "2026-12-28T20:45:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.0 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 88,
+        "pari": "PLUS DE 3.5 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Melbourne Victory vs Wellington Phoenix FC",
+      "competition": "A-League",
+      "commence_time": "2026-12-29T08:45:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Wrexham AFC vs Blackburn Rovers",
+      "competition": "Championship",
+      "commence_time": "2026-12-29T18:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.76,
+        "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Over"
+        "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "US Catanzaro 1929 vs Empoli",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-27T14:00:00Z",
+      "match": "Casa Pia vs Famalicão",
+      "competition": "Primeira Liga - Portugal",
+      "commence_time": "2026-12-29T18:45:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.68,
+        "pari": "PLUS DE 2.25 BUTS",
+        "cote": 1.82,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
+        "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "Mantova vs Padova",
-      "competition": "Serie B - Italy",
-      "commence_time": "2026-12-27T14:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.63,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
+      "match": "Tottenham Hotspur vs Brighton and Hove Albion",
+      "competition": "EPL",
+      "commence_time": "2026-12-29T19:30:00Z",
+      "modele_a": null,
       "score": null
     }
   ],
