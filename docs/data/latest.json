@@ -1,30 +1,17 @@
 {
-  "generated_at": "2026-12-28T04:19:37.498992+00:00",
+  "generated_at": "2026-12-28T15:22:30.273187+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Sydney FC vs Macarthur FC",
-      "competition": "A-League",
-      "commence_time": "2026-12-28T08:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.62,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "CS Maritimo vs Braga",
       "competition": "Primeira Liga - Portugal",
       "commence_time": "2026-12-28T18:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.77,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.8,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -41,10 +28,10 @@
       "competition": "Primeira Liga - Portugal",
       "commence_time": "2026-12-28T20:45:00Z",
       "modele_a": {
-        "pari": "PLUS DE 3.5 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.76,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -62,7 +49,7 @@
       "commence_time": "2026-12-29T18:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.76,
+        "cote": 1.77,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -75,7 +62,7 @@
       "commence_time": "2026-12-29T18:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.25 BUTS",
-        "cote": 1.82,
+        "cote": 1.84,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -87,10 +74,23 @@
       "competition": "EPL",
       "commence_time": "2026-12-29T19:30:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.75 BUTS",
-        "cote": 1.79,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Hull City vs Leeds United",
+      "competition": "EPL",
+      "commence_time": "2026-12-29T19:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.25 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
