@@ -1,46 +1,19 @@
 {
-  "generated_at": "2026-12-28T15:22:30.273187+00:00",
+  "generated_at": "2026-12-29T01:25:18.412963+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
     {
-      "match": "CS Maritimo vs Braga",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-28T18:00:00Z",
+      "match": "Melbourne Victory vs Wellington Phoenix FC",
+      "competition": "A-League",
+      "commence_time": "2026-12-29T08:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.8,
+        "cote": 1.85,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
-      "score": null
-    },
-    {
-      "match": "Gil Vicente vs Arouca",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-28T18:45:00Z",
-      "modele_a": null,
-      "score": null
-    },
-    {
-      "match": "FC Porto vs Nacional",
-      "competition": "Primeira Liga - Portugal",
-      "commence_time": "2026-12-28T20:45:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.76,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Melbourne Victory vs Wellington Phoenix FC",
-      "competition": "A-League",
-      "commence_time": "2026-12-29T08:45:00Z",
-      "modele_a": null,
       "score": null
     },
     {
@@ -49,7 +22,7 @@
       "commence_time": "2026-12-29T18:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.77,
+        "cote": 1.73,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -62,7 +35,7 @@
       "commence_time": "2026-12-29T18:45:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.25 BUTS",
-        "cote": 1.84,
+        "cote": 1.85,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -73,13 +46,7 @@
       "match": "Tottenham Hotspur vs Brighton and Hove Albion",
       "competition": "EPL",
       "commence_time": "2026-12-29T19:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
+      "modele_a": null,
       "score": null
     },
     {
@@ -91,6 +58,45 @@
         "cote": 1.85,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Accrington Stanley vs Rotherham United",
+      "competition": "League 2",
+      "commence_time": "2026-12-29T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Gillingham vs Barnet",
+      "competition": "League 2",
+      "commence_time": "2026-12-29T19:45:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.71,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Barnsley vs Burton Albion",
+      "competition": "League 1",
+      "commence_time": "2026-12-29T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.54,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
