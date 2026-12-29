@@ -1,28 +1,15 @@
 {
-  "generated_at": "2026-12-29T01:25:18.412963+00:00",
+  "generated_at": "2026-12-29T14:24:34.851469+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Melbourne Victory vs Wellington Phoenix FC",
-      "competition": "A-League",
-      "commence_time": "2026-12-29T08:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Wrexham AFC vs Blackburn Rovers",
       "competition": "Championship",
       "commence_time": "2026-12-29T18:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.73,
+        "cote": 1.64,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -33,20 +20,20 @@
       "match": "Casa Pia vs Famalicão",
       "competition": "Primeira Liga - Portugal",
       "commence_time": "2026-12-29T18:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.25 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
+      "modele_a": null,
       "score": null
     },
     {
       "match": "Tottenham Hotspur vs Brighton and Hove Albion",
       "competition": "EPL",
       "commence_time": "2026-12-29T19:30:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.83,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
       "score": null
     },
     {
@@ -54,10 +41,10 @@
       "competition": "EPL",
       "commence_time": "2026-12-29T19:30:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.25 BUTS",
-        "cote": 1.85,
+        "pari": "VICTOIRE LEEDS UNITED",
+        "cote": 1.84,
         "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "motif": "Cote extérieur en fourchette favorite",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -94,9 +81,22 @@
       "commence_time": "2026-12-29T19:45:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.54,
+        "cote": 1.55,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Blackpool vs Bradford City",
+      "competition": "League 1",
+      "commence_time": "2026-12-29T19:45:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.79,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
