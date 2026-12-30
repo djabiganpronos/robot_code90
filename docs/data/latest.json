@@ -1,30 +1,17 @@
 {
-  "generated_at": "2026-12-30T04:37:30.326010+00:00",
+  "generated_at": "2026-12-30T13:31:36.585257+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
-    {
-      "match": "Brisbane Roar vs Perth Glory",
-      "competition": "A-League",
-      "commence_time": "2026-12-30T08:40:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.72,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
     {
       "match": "Fulham vs Arsenal",
       "competition": "EPL",
       "commence_time": "2026-12-30T19:30:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.75 BUTS",
-        "cote": 1.84,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "VICTOIRE ARSENAL",
+        "cote": 1.54,
+        "indice_fixe": 78,
+        "motif": "Cote extérieur en fourchette favorite",
         "tendance_publique": "1X2"
       },
       "score": null
@@ -33,7 +20,13 @@
       "match": "Crystal Palace vs Bournemouth",
       "competition": "EPL",
       "commence_time": "2026-12-30T19:30:00Z",
-      "modele_a": null,
+      "modele_a": {
+        "pari": "MOINS DE 2.75 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
       "score": null
     },
     {
@@ -42,7 +35,7 @@
       "commence_time": "2026-12-30T19:30:00Z",
       "modele_a": {
         "pari": "VICTOIRE BRENTFORD",
-        "cote": 1.74,
+        "cote": 1.73,
         "indice_fixe": 78,
         "motif": "Cote extérieur en fourchette favorite",
         "tendance_publique": "Neutre"
@@ -55,7 +48,7 @@
       "commence_time": "2026-12-30T19:30:00Z",
       "modele_a": {
         "pari": "VICTOIRE MANCHESTER UNITED",
-        "cote": 1.61,
+        "cote": 1.57,
         "indice_fixe": 78,
         "motif": "Cote domicile en fourchette favorite",
         "tendance_publique": "Neutre"
@@ -68,7 +61,7 @@
       "commence_time": "2026-12-30T19:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.85,
+        "cote": 1.83,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "1X2"
@@ -98,6 +91,19 @@
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Rangers vs Dundee FC",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2026-12-30T19:45:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.85,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "1X2"
       },
       "score": null
     }
