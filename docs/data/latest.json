@@ -1,93 +1,54 @@
 {
-  "generated_at": "2026-12-30T13:31:36.585257+00:00",
+  "generated_at": "2026-12-30T23:11:13.623340+00:00",
   "erreur": null,
   "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Fulham vs Arsenal",
-      "competition": "EPL",
-      "commence_time": "2026-12-30T19:30:00Z",
+      "match": "Central Coast Mariners vs Melbourne City",
+      "competition": "A-League",
+      "commence_time": "2026-12-31T08:00:00Z",
       "modele_a": {
-        "pari": "VICTOIRE ARSENAL",
-        "cote": 1.54,
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.56,
         "indice_fixe": 78,
-        "motif": "Cote extérieur en fourchette favorite",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Crystal Palace vs Bournemouth",
-      "competition": "EPL",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.75 BUTS",
-        "cote": 1.85,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Coventry City vs Brentford",
-      "competition": "EPL",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "modele_a": {
-        "pari": "VICTOIRE BRENTFORD",
-        "cote": 1.73,
-        "indice_fixe": 78,
-        "motif": "Cote extérieur en fourchette favorite",
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "Manchester United vs Sunderland",
-      "competition": "EPL",
-      "commence_time": "2026-12-30T19:30:00Z",
+      "match": "Al-Ettifaq vs Al-Fayha",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-31T13:10:00Z",
       "modele_a": {
-        "pari": "VICTOIRE MANCHESTER UNITED",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.66,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Al-Kholood vs Al-Hazem",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-31T15:10:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
         "cote": 1.57,
         "indice_fixe": 78,
-        "motif": "Cote domicile en fourchette favorite",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Newcastle United vs Nottingham Forest",
-      "competition": "EPL",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Aberdeen vs Motherwell",
-      "competition": "Premiership - Scotland",
-      "commence_time": "2026-12-30T19:45:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.71,
-        "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "Dundee United vs Celtic",
-      "competition": "Premiership - Scotland",
-      "commence_time": "2026-12-30T19:45:00Z",
+      "match": "Al-Ittihad vs Al-Taawoun",
+      "competition": "Saudi Pro League",
+      "commence_time": "2026-12-31T17:00:00Z",
       "modele_a": {
         "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.83,
+        "cote": 1.57,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -95,15 +56,54 @@
       "score": null
     },
     {
-      "match": "Rangers vs Dundee FC",
-      "competition": "Premiership - Scotland",
-      "commence_time": "2026-12-30T19:45:00Z",
+      "match": "Auckland FC vs Adelaide United",
+      "competition": "A-League",
+      "commence_time": "2027-01-01T04:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
-        "cote": 1.85,
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.5,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Western Sydney Wanderers vs Macarthur FC",
+      "competition": "A-League",
+      "commence_time": "2027-01-01T08:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.44,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Millwall vs Wolverhampton Wanderers",
+      "competition": "Championship",
+      "commence_time": "2027-01-01T12:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Abha Club vs Al-Fateh",
+      "competition": "Saudi Pro League",
+      "commence_time": "2027-01-01T12:50:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.79,
         "indice_fixe": 82,
         "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
+        "tendance_publique": "Neutre"
       },
       "score": null
     }
