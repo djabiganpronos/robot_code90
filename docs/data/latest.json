@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T23:02:47.055596+00:00",
+  "generated_at": "2027-01-01T04:58:34.056064+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 9,
   "matchs": [
     {
       "match": "Auckland FC vs Adelaide United",
@@ -9,7 +9,7 @@
       "commence_time": "2027-01-01T04:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.5,
+        "cote": 1.72,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -103,6 +103,19 @@
         "cote": 1.65,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Birmingham City vs Portsmouth",
+      "competition": "Championship",
+      "commence_time": "2027-01-01T15:00:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 2.5 BUTS",
+        "cote": 1.68,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "1X2"
       },
       "score": null
