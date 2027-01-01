@@ -1,119 +1,93 @@
 {
-  "generated_at": "2027-01-01T14:22:02.849046+00:00",
+  "generated_at": "2027-01-01T23:08:40.525317+00:00",
   "erreur": null,
-  "nb_matchs": 11,
+  "nb_matchs": 8,
   "matchs": [
     {
-      "match": "Millwall vs Wolverhampton Wanderers",
-      "competition": "Championship",
-      "commence_time": "2027-01-01T12:30:00Z",
+      "match": "Wellington Phoenix FC vs Newcastle Jets FC",
+      "competition": "A-League",
+      "commence_time": "2027-01-02T04:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.03,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.32,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "Abha Club vs Al-Fateh",
-      "competition": "Saudi Pro League",
-      "commence_time": "2027-01-01T12:50:00Z",
+      "match": "Sydney FC vs Brisbane Roar",
+      "competition": "A-League",
+      "commence_time": "2027-01-02T08:40:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.78,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Cagliari vs Genoa",
+      "competition": "Serie A - Italy",
+      "commence_time": "2027-01-02T11:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.0 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Brighton and Hove Albion vs Manchester United",
+      "competition": "EPL",
+      "commence_time": "2027-01-02T12:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.0 BUTS",
         "cote": 1.83,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "1X2"
+      },
+      "score": null
+    },
+    {
+      "match": "Dundee FC vs Dundee United",
+      "competition": "Premiership - Scotland",
+      "commence_time": "2027-01-02T12:30:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.63,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
     },
     {
-      "match": "Neom vs Al-Ahli",
-      "competition": "Saudi Pro League",
-      "commence_time": "2027-01-01T14:00:00Z",
+      "match": "Rayo Vallecano vs Atlético Madrid",
+      "competition": "La Liga - Spain",
+      "commence_time": "2027-01-02T13:00:00Z",
       "modele_a": {
-        "pari": "MOINS DE 3.5 BUTS",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.78,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "SD Eibar vs Real Sociedad B",
+      "competition": "La Liga 2 - Spain",
+      "commence_time": "2027-01-02T13:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 2.5 BUTS",
         "cote": 1.62,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Accrington Stanley vs Shrewsbury Town",
-      "competition": "League 2",
-      "commence_time": "2027-01-01T15:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.77,
-        "indice_fixe": 88,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Over"
-      },
-      "score": null
-    },
-    {
-      "match": "Newport County vs Barnet",
-      "competition": "League 2",
-      "commence_time": "2027-01-01T15:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Barnsley vs Notts County",
-      "competition": "League 1",
-      "commence_time": "2027-01-01T15:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.66,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Birmingham City vs Portsmouth",
-      "competition": "Championship",
-      "commence_time": "2027-01-01T15:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.7,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Derby County vs Blackburn Rovers",
-      "competition": "Championship",
-      "commence_time": "2027-01-01T15:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.73,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Blackpool vs Doncaster Rovers",
-      "competition": "League 1",
-      "commence_time": "2027-01-01T15:00:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.65,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -121,27 +95,14 @@
       "score": null
     },
     {
-      "match": "Wrexham AFC vs Bolton Wanderers",
-      "competition": "Championship",
-      "commence_time": "2027-01-01T15:00:00Z",
+      "match": "Al-Faisaly KSA FC vs Al-Riyadh",
+      "competition": "Saudi Pro League",
+      "commence_time": "2027-01-02T13:30:00Z",
       "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.72,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
-    {
-      "match": "Wigan Athletic vs Bradford City",
-      "competition": "League 1",
-      "commence_time": "2027-01-01T15:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 2.5 BUTS",
-        "cote": 1.66,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
+        "pari": "PLUS DE 2.5 BUTS",
+        "cote": 1.62,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
