@@ -1,69 +1,31 @@
 {
-  "generated_at": "2027-01-02T04:31:17.019323+00:00",
+  "generated_at": "2027-01-02T12:54:35.958832+00:00",
   "erreur": null,
-  "nb_matchs": 9,
+  "nb_matchs": 11,
   "matchs": [
-    {
-      "match": "Wellington Phoenix FC vs Newcastle Jets FC",
-      "competition": "A-League",
-      "commence_time": "2027-01-02T04:00:00Z",
-      "modele_a": {
-        "pari": "MOINS DE 4.5 BUTS",
-        "cote": 1.75,
-        "indice_fixe": 82,
-        "motif": "Verrouillage marché (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
-      "score": null
-    },
-    {
-      "match": "Sydney FC vs Brisbane Roar",
-      "competition": "A-League",
-      "commence_time": "2027-01-02T08:40:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.75,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
-      "score": null
-    },
     {
       "match": "Cagliari vs Genoa",
       "competition": "Serie A - Italy",
       "commence_time": "2027-01-02T11:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 2.0 BUTS",
-        "cote": 1.83,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "Neutre"
-      },
+      "modele_a": null,
       "score": null
     },
     {
       "match": "Brighton and Hove Albion vs Manchester United",
       "competition": "EPL",
       "commence_time": "2027-01-02T12:30:00Z",
-      "modele_a": {
-        "pari": "PLUS DE 3.0 BUTS",
-        "cote": 1.82,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
-        "tendance_publique": "1X2"
-      },
+      "modele_a": null,
       "score": null
     },
     {
       "match": "Dundee FC vs Dundee United",
       "competition": "Premiership - Scotland",
-      "commence_time": "2027-01-02T12:30:00Z",
+      "commence_time": "2027-01-02T12:32:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.63,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.53,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -87,7 +49,7 @@
       "commence_time": "2027-01-02T13:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.65,
+        "cote": 1.75,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -100,7 +62,7 @@
       "commence_time": "2027-01-02T13:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.62,
+        "cote": 1.64,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -111,7 +73,53 @@
       "match": "Fiorentina vs Lazio",
       "competition": "Serie A - Italy",
       "commence_time": "2027-01-02T14:00:00Z",
+      "modele_a": {
+        "pari": "PLUS DE 3.0 BUTS",
+        "cote": 1.82,
+        "indice_fixe": 78,
+        "motif": "Flux offensif (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Torino vs Venezia",
+      "competition": "Serie A - Italy",
+      "commence_time": "2027-01-02T14:00:00Z",
       "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Diriyah Club vs Al-Shabab",
+      "competition": "Saudi Pro League",
+      "commence_time": "2027-01-02T14:55:00Z",
+      "modele_a": {
+        "pari": "MOINS DE 3.5 BUTS",
+        "cote": 1.49,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
+        "tendance_publique": "Neutre"
+      },
+      "score": null
+    },
+    {
+      "match": "Arsenal vs Ipswich Town",
+      "competition": "EPL",
+      "commence_time": "2027-01-02T15:00:00Z",
+      "modele_a": null,
+      "score": null
+    },
+    {
+      "match": "Brentford vs Crystal Palace",
+      "competition": "EPL",
+      "commence_time": "2027-01-02T15:00:00Z",
+      "modele_a": {
+        "pari": "VICTOIRE BRENTFORD",
+        "cote": 1.58,
+        "indice_fixe": 78,
+        "motif": "Cote domicile en fourchette favorite",
+        "tendance_publique": "Over"
+      },
       "score": null
     }
   ],
