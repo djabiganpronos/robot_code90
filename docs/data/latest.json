@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T23:08:40.525317+00:00",
+  "generated_at": "2027-01-02T04:31:17.019323+00:00",
   "erreur": null,
-  "nb_matchs": 8,
+  "nb_matchs": 9,
   "matchs": [
     {
       "match": "Wellington Phoenix FC vs Newcastle Jets FC",
       "competition": "A-League",
       "commence_time": "2027-01-02T04:00:00Z",
       "modele_a": {
-        "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.32,
-        "indice_fixe": 78,
-        "motif": "Flux offensif (seuil de cote)",
+        "pari": "MOINS DE 4.5 BUTS",
+        "cote": 1.75,
+        "indice_fixe": 82,
+        "motif": "Verrouillage marché (seuil de cote)",
         "tendance_publique": "Neutre"
       },
       "score": null
@@ -22,7 +22,7 @@
       "commence_time": "2027-01-02T08:40:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.78,
+        "cote": 1.75,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "1X2"
@@ -35,7 +35,7 @@
       "commence_time": "2027-01-02T11:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.0 BUTS",
-        "cote": 1.82,
+        "cote": 1.83,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -48,7 +48,7 @@
       "commence_time": "2027-01-02T12:30:00Z",
       "modele_a": {
         "pari": "PLUS DE 3.0 BUTS",
-        "cote": 1.83,
+        "cote": 1.82,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "1X2"
@@ -87,7 +87,7 @@
       "commence_time": "2027-01-02T13:00:00Z",
       "modele_a": {
         "pari": "PLUS DE 2.5 BUTS",
-        "cote": 1.62,
+        "cote": 1.65,
         "indice_fixe": 78,
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
@@ -105,6 +105,13 @@
         "motif": "Flux offensif (seuil de cote)",
         "tendance_publique": "Neutre"
       },
+      "score": null
+    },
+    {
+      "match": "Fiorentina vs Lazio",
+      "competition": "Serie A - Italy",
+      "commence_time": "2027-01-02T14:00:00Z",
+      "modele_a": null,
       "score": null
     }
   ],
